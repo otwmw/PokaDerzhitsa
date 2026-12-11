@@ -1,0 +1,1467 @@
+{
+  "status": "verified",
+  "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content",
+  "project": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa",
+  "backup": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Saved\\PreparationBackup_20261211_191056",
+  "count": 243,
+  "files": [
+    {
+      "relative": "2_1DYING.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\2_1DYING.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\2_1DYING.uasset",
+      "sha256": "ED795DCA8C9BAE5D0CAC3E0CD1D8099151F8F804C07C8A1BAD61017D0B896B9B"
+    },
+    {
+      "relative": "2_1JUSTWORKING.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\2_1JUSTWORKING.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\2_1JUSTWORKING.uasset",
+      "sha256": "31886DE1166131E8194F7D6D7C18EEA26CD2DC1DB0BF3009B1D2D27A221B331C"
+    },
+    {
+      "relative": "2_1TALKINGTODOCTOR.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\2_1TALKINGTODOCTOR.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\2_1TALKINGTODOCTOR.uasset",
+      "sha256": "A2E342B97FCD88EA0892277D5493A01CDEE6A5FF347E107CFDC13C553AC5D86A"
+    },
+    {
+      "relative": "2_1WITHFRIENDS.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\2_1WITHFRIENDS.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\2_1WITHFRIENDS.uasset",
+      "sha256": "27ADF88320F9ACD73F02D0F030BA027C4928B456E1A94ADE5ABCB4879EC88682"
+    },
+    {
+      "relative": "2_1WORKWORKWORK.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\2_1WORKWORKWORK.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\2_1WORKWORKWORK.uasset",
+      "sha256": "724E32B056A68827329508CABDA872986CA6ACFC15ECDCB3038A9D25DFFDF1FB"
+    },
+    {
+      "relative": "2_DOCTOR1GAMEPLAY.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\2_DOCTOR1GAMEPLAY.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\2_DOCTOR1GAMEPLAY.uasset",
+      "sha256": "67CF3050F6AACFAE29AF48F61964E127140C67D9F2ABB7F7E5107D0BCB2F9BB1"
+    },
+    {
+      "relative": "4END.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\4END.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\4END.uasset",
+      "sha256": "20615503CCFEC5D5FC79F6906FB0D628BFDCB496485EDF86ABBB375DBD892958"
+    },
+    {
+      "relative": "4EVERYROOMLVL.umap",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\4EVERYROOMLVL.umap",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\4EVERYROOMLVL.umap",
+      "sha256": "C9DEAAE664E55BD9FF76048033B6119C16E0EF41BE9E3E1AA748CAD6B414C357"
+    },
+    {
+      "relative": "4EVERYROOMLVLFAMTORAINBOWTODOC.umap",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\4EVERYROOMLVLFAMTORAINBOWTODOC.umap",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\4EVERYROOMLVLFAMTORAINBOWTODOC.umap",
+      "sha256": "7609DD66653AA92A0E04DFD8CB0D1E4772A95643E641E9984330C83120661D9F"
+    },
+    {
+      "relative": "4MAGICIAN.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\4MAGICIAN.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\4MAGICIAN.uasset",
+      "sha256": "DFA4B389CC8696D6BDDCA219E669E31C86827A2470FD3EA7C39C826E9EC4429A"
+    },
+    {
+      "relative": "4PARTY.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\4PARTY.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\4PARTY.uasset",
+      "sha256": "4CAB38DB0286A82F3E8369B550DD39DDCB8B98412BD3CF2AE8C87668443E13D5"
+    },
+    {
+      "relative": "4SEQDOC.umap",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\4SEQDOC.umap",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\4SEQDOC.umap",
+      "sha256": "C2CAF70A8C7C1454D1C3A878A2A2802EC649B8F0AE4FB09FB2AA9FF8D696A15E"
+    },
+    {
+      "relative": "asset_screenshots.umap",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\asset_screenshots.umap",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\asset_screenshots.umap",
+      "sha256": "247FC3EE24B2FB97C38A7D6C9CEFC9CEBE370405A26CD5EF4097BD2DD615A94E"
+    },
+    {
+      "relative": "before.umap",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\before.umap",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\before.umap",
+      "sha256": "6FB2CD655074547202D7721E38746C6EBF810FCF98528DE6107AF1B80A77CF17"
+    },
+    {
+      "relative": "chair2.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\chair2.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\chair2.uasset",
+      "sha256": "AA0249FACBE77D6E40C1A2B335D9C00C77B9A34828C75A8EAF760C38854B47F1"
+    },
+    {
+      "relative": "famtorainbowtodoc.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\famtorainbowtodoc.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\famtorainbowtodoc.uasset",
+      "sha256": "CB69178642726586C188A7F1C2F9D3A03ED319054B40D756E098A49331F546E9"
+    },
+    {
+      "relative": "filmlvl.umap",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\filmlvl.umap",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\filmlvl.umap",
+      "sha256": "C98F2C70A5644D56A4DE14E18BB3627A65915B769A617E0BD91D6AB89074E52D"
+    },
+    {
+      "relative": "filmlvlseq.umap",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\filmlvlseq.umap",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\filmlvlseq.umap",
+      "sha256": "12A20D4EC7827C562B8C6D6EF7247897B48D2732282E4A2C33192D064518DB0E"
+    },
+    {
+      "relative": "filmlvlseq2.umap",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\filmlvlseq2.umap",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\filmlvlseq2.umap",
+      "sha256": "B2B009038E40E6E3704C0547E9D7E3A87C7641B8C007204C1F629B7BB77E3AEC"
+    },
+    {
+      "relative": "filmlvlseq3.umap",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\filmlvlseq3.umap",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\filmlvlseq3.umap",
+      "sha256": "43D9D2601204D8D70FB7DC2C5A06FDE943B33CD39792D98A21917D984F641871"
+    },
+    {
+      "relative": "first.umap",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\first.umap",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\first.umap",
+      "sha256": "25C05D885398CACB05B267D03468BE2EEF1683A896085EDBA7917C5000A414E8"
+    },
+    {
+      "relative": "four.umap",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\four.umap",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\four.umap",
+      "sha256": "F33CCBB472827EEDC2736C3BF3052ED014DF3B5C22B6CA1CD6BE2B2AC4DDABCC"
+    },
+    {
+      "relative": "fourseq.umap",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\fourseq.umap",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\fourseq.umap",
+      "sha256": "B1194F9E7A998A9DB7EA2FFB764940E35A6CBD42E0F37A1A17E642AE49F21282"
+    },
+    {
+      "relative": "long2.umap",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\long2.umap",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\long2.umap",
+      "sha256": "D4204CEA4D0E50434F8527594E942FA492F7189DE045DC121DECB20E9AC106EF"
+    },
+    {
+      "relative": "longread.umap",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\longread.umap",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\longread.umap",
+      "sha256": "2001405CB1ABD2DA52E54F4D770B0B3FE8B5161E77AC82FCA6EA2B93709E0A24"
+    },
+    {
+      "relative": "lvl1.umap",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\lvl1.umap",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\lvl1.umap",
+      "sha256": "6EB752453F677BEB8F682F770909313D1A1D90AEF27597FEA1B11C6726586E40"
+    },
+    {
+      "relative": "NewLevelSequence.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\NewLevelSequence.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\NewLevelSequence.uasset",
+      "sha256": "D3B1E1B1F21087A195C093E2C697FB01E6F3646855E3173545E1A1B076DE5AF7"
+    },
+    {
+      "relative": "NewLevelSequence1.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\NewLevelSequence1.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\NewLevelSequence1.uasset",
+      "sha256": "1B1F07E212B6CBDE5C4B23B096E455FB9865A3BA36F695152996800EE3460E2D"
+    },
+    {
+      "relative": "NewLevelSequence10.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\NewLevelSequence10.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\NewLevelSequence10.uasset",
+      "sha256": "A77CA7F8C5E4378671C07F354018BDD13CBA131CA5A8741463DCEE9182EE1668"
+    },
+    {
+      "relative": "NewLevelSequence11.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\NewLevelSequence11.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\NewLevelSequence11.uasset",
+      "sha256": "75CC34CEB0BB0DAD3AB426F24A112D44D343278D3D2C4C0DC93469E3509CF094"
+    },
+    {
+      "relative": "NewLevelSequence2.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\NewLevelSequence2.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\NewLevelSequence2.uasset",
+      "sha256": "A47DFE45E3AF8644444FA713AECB4AB34EF973FECF5FC4DF5EB27133FAD77C26"
+    },
+    {
+      "relative": "NewLevelSequence3.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\NewLevelSequence3.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\NewLevelSequence3.uasset",
+      "sha256": "69DD28B2112B5A15501AEA251518DEBB4CE2E7AA0B24B78CD2EBA048109A5DE0"
+    },
+    {
+      "relative": "NewLevelSequence4.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\NewLevelSequence4.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\NewLevelSequence4.uasset",
+      "sha256": "B2C3A1EE138A754F011D723B7D31A3C05A4164CD1D543A6F424D2BCCB4621CC6"
+    },
+    {
+      "relative": "NewLevelSequence5.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\NewLevelSequence5.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\NewLevelSequence5.uasset",
+      "sha256": "A634970C9DD723196F8F1EFAF939E982D8BF53BC201E245F1123575ABBA6D8A4"
+    },
+    {
+      "relative": "NewLevelSequence6.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\NewLevelSequence6.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\NewLevelSequence6.uasset",
+      "sha256": "7699FBC5137AEE1748015C340A0F87BEDE2804ADE9F6A5213EF053817B2EAA10"
+    },
+    {
+      "relative": "NewLevelSequence7.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\NewLevelSequence7.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\NewLevelSequence7.uasset",
+      "sha256": "4BD2F681F0222310195B33FAD043C57208A7C36543D73BDD4A79AD844964A0B2"
+    },
+    {
+      "relative": "NewLevelSequence8.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\NewLevelSequence8.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\NewLevelSequence8.uasset",
+      "sha256": "2A74D77DECD3B381824B4694DA9DA7DBDA4EC33396E4F9AAFABF0780DC0B3829"
+    },
+    {
+      "relative": "NewLevelSequence9.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\NewLevelSequence9.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\NewLevelSequence9.uasset",
+      "sha256": "E404946F6B6C7FE8D2AAF7176F23467F9A8B35BB014C42A8167C8AB0EEF1CD8A"
+    },
+    {
+      "relative": "newposter.umap",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\newposter.umap",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\newposter.umap",
+      "sha256": "EE1BB06E93A4FA1B41D01E3B285116E84762291ED99E93EA7AD54CA5DD8B2B57"
+    },
+    {
+      "relative": "one.umap",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\one.umap",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\one.umap",
+      "sha256": "D1E5DD070CCE8C4BC582E1D0C9C30C810A7ED346C515413EC28C028D1C3633FB"
+    },
+    {
+      "relative": "oneseq.umap",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\oneseq.umap",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\oneseq.umap",
+      "sha256": "218EA306DF10B5EB108E266267326CE87BC48D727FE1F5126FA41FE879EF6AFD"
+    },
+    {
+      "relative": "Plane_001.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\Plane_001.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\Plane_001.uasset",
+      "sha256": "A7C25A161423AFB89A299DB6678C02F4390AF6B41F38BAA619835BFAF96DB5C6"
+    },
+    {
+      "relative": "Plane_005.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\Plane_005.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\Plane_005.uasset",
+      "sha256": "9BC37FBFB9195133E56E3B285EC16821D5B3182702079A97F38786B70AF1A170"
+    },
+    {
+      "relative": "Plane.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\Plane.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\Plane.uasset",
+      "sha256": "1D116F032A44E4FED69592F425F87FF702C4888872972B5E64AFE822CCBE8F3E"
+    },
+    {
+      "relative": "poster.umap",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\poster.umap",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\poster.umap",
+      "sha256": "A0B1E4BBB4E52C4AEC14E10D96C2A4A4402BA9F24D4B42EB28BB3AACBFFCD900"
+    },
+    {
+      "relative": "presentation.umap",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\presentation.umap",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\presentation.umap",
+      "sha256": "D0884F6E5A9FBA7AB236C8ADCDFFFD7F33F2C7F97F911C5334375B7086B060DC"
+    },
+    {
+      "relative": "reroom.umap",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\reroom.umap",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\reroom.umap",
+      "sha256": "B6AA9539BCA820228581D7275356CB6EEC077D24317C88AD35786099D744AF49"
+    },
+    {
+      "relative": "rooms.umap",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\rooms.umap",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\rooms.umap",
+      "sha256": "79E2905145244D5C5E5F40DCF09A246B20656A5448DF890095E643BD73B1D611"
+    },
+    {
+      "relative": "SITTINGATHOME.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\SITTINGATHOME.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\SITTINGATHOME.uasset",
+      "sha256": "D23F696C8ACBEF8A0C9DB5F141A193736052BCCB079482930958A487F75445C0"
+    },
+    {
+      "relative": "Stray-Kids-스트레이-키즈-Sunshine-Instrumental-Remake_Cue.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\Stray-Kids-스트레이-키즈-Sunshine-Instrumental-Remake_Cue.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\Stray-Kids-스트레이-키즈-Sunshine-Instrumental-Remake_Cue.uasset",
+      "sha256": "C537062D1A63F0C9BA4423405A2E494A90CFF537B3D1ADDB9C996F8F5792F6C6"
+    },
+    {
+      "relative": "Stray-Kids-스트레이-키즈-Sunshine-Instrumental-Remake.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\Stray-Kids-스트레이-키즈-Sunshine-Instrumental-Remake.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\Stray-Kids-스트레이-키즈-Sunshine-Instrumental-Remake.uasset",
+      "sha256": "ECE6580F9948B87E77E4C1FD09FEEBC6EC798C277C45A64D1A723F40748A6986"
+    },
+    {
+      "relative": "three.umap",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\three.umap",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\three.umap",
+      "sha256": "32B82157FC3BAA76FA8D4C090CBE474A467B26C1CB7EB1CC654E2EE0E540B04B"
+    },
+    {
+      "relative": "threeseq.umap",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\threeseq.umap",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\threeseq.umap",
+      "sha256": "FF2978E5CE5EF7C80D055A297AC9EA8759BC831EC17B3EF7DFB1A43CC2E3D80A"
+    },
+    {
+      "relative": "two.umap",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\two.umap",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\two.umap",
+      "sha256": "D13E8DB905690690CEB36D6FA6A0795D6AAFFDEF7B92EC81DAC882FDE9DB5980"
+    },
+    {
+      "relative": "twoseq.umap",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\twoseq.umap",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\twoseq.umap",
+      "sha256": "5A97067225EB5C566BFCAE8A22C9A565B902F3ABCDD81243009B224FFD116A9B"
+    },
+    {
+      "relative": "WALKINGTODOCTOR.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\WALKINGTODOCTOR.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\WALKINGTODOCTOR.uasset",
+      "sha256": "447461D020AC8FA8CD50F2997E592396F1EFF670D2DAA8E9933A38BFD5ABBE20"
+    },
+    {
+      "relative": "characters\\FINALGIRLANIMATIONS2_Anim1.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\characters\\FINALGIRLANIMATIONS2_Anim1.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\characters\\FINALGIRLANIMATIONS2_Anim1.uasset",
+      "sha256": "110BDEE57BDD622A284B08BD99D937A6B03EABBDAFE7B01038BA092D8EA39496"
+    },
+    {
+      "relative": "characters\\FINALGIRLANIMATIONS2_Anim2.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\characters\\FINALGIRLANIMATIONS2_Anim2.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\characters\\FINALGIRLANIMATIONS2_Anim2.uasset",
+      "sha256": "8B213EC136E6B8BE5889BE2E40C6A254852A7CFCE9D6A9D1821A202C853521CD"
+    },
+    {
+      "relative": "characters\\FINALGIRLANIMATIONS2_Anim3.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\characters\\FINALGIRLANIMATIONS2_Anim3.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\characters\\FINALGIRLANIMATIONS2_Anim3.uasset",
+      "sha256": "2178DC9A363853FBBB6FF8E180FD95C7D40C86DDF01C6F9522D80D204E9C024C"
+    },
+    {
+      "relative": "characters\\FINALGIRLANIMATIONS2_Skeleton.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\characters\\FINALGIRLANIMATIONS2_Skeleton.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\characters\\FINALGIRLANIMATIONS2_Skeleton.uasset",
+      "sha256": "A7C2C59CC1A535467906C3AFD2F651DAC0675C2AC13C4F2A7726E5EEFD6352AD"
+    },
+    {
+      "relative": "characters\\FINALGIRLANIMATIONS2.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\characters\\FINALGIRLANIMATIONS2.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\characters\\FINALGIRLANIMATIONS2.uasset",
+      "sha256": "669F5E6556B97D0C2F4C241564613E0E4113FC9467BEC23BCD8292F487CA7751"
+    },
+    {
+      "relative": "characters\\FINALGIRLDYING.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\characters\\FINALGIRLDYING.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\characters\\FINALGIRLDYING.uasset",
+      "sha256": "4E332B876D10745786821F152DFA53F715CC86EBD820AD4BC7AAF8B856F4446E"
+    },
+    {
+      "relative": "characters\\FINALGIRLMESH.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\characters\\FINALGIRLMESH.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\characters\\FINALGIRLMESH.uasset",
+      "sha256": "9BB7E62B0B96B97454EDB4458FBD78B2A36F8576C12B10568FEA5462BB513D3D"
+    },
+    {
+      "relative": "characters\\Girl_HuggingEnd.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\characters\\Girl_HuggingEnd.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\characters\\Girl_HuggingEnd.uasset",
+      "sha256": "FCC2EFCFD152B1481B22A9F1F6A57092E257819657ADCD6807B08707C9BFB14E"
+    },
+    {
+      "relative": "characters\\Girl_HuggingStart.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\characters\\Girl_HuggingStart.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\characters\\Girl_HuggingStart.uasset",
+      "sha256": "5F43F4B75A9270BE689D12CF5049518FD6634FE233CB0FA7CD7AD4F9423DA942"
+    },
+    {
+      "relative": "characters\\Girl_Idle.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\characters\\Girl_Idle.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\characters\\Girl_Idle.uasset",
+      "sha256": "8894EA038139896989D2206076316DC5D05F341515B555B5B7B010768BBAEE3E"
+    },
+    {
+      "relative": "characters\\Girl_SittingEnd.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\characters\\Girl_SittingEnd.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\characters\\Girl_SittingEnd.uasset",
+      "sha256": "9CEBB293BF91B87921D898CA6310F61F9D0E05A40DB64C073AF95A969F2CDEE6"
+    },
+    {
+      "relative": "characters\\Girl_SittingIdle.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\characters\\Girl_SittingIdle.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\characters\\Girl_SittingIdle.uasset",
+      "sha256": "F3B630C68F46AEA81213DD7568C5FB348106990AEAECD120A65B2A98D5EA4B22"
+    },
+    {
+      "relative": "characters\\Girl_SittingIdle1.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\characters\\Girl_SittingIdle1.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\characters\\Girl_SittingIdle1.uasset",
+      "sha256": "A0546AB42A8FC0EEC01E62FAEA8A1219DDF6A206C669BD3820107A790B8DFF72"
+    },
+    {
+      "relative": "characters\\Girl_SittingIdle2.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\characters\\Girl_SittingIdle2.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\characters\\Girl_SittingIdle2.uasset",
+      "sha256": "8A625F7D5847D167A278A063E9D5E1A52508BC3277F882EAA7355A1EC4D29C58"
+    },
+    {
+      "relative": "characters\\Girl_SittingStart.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\characters\\Girl_SittingStart.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\characters\\Girl_SittingStart.uasset",
+      "sha256": "204CEF712DBD571844BE50111E7617DEC39372A625E349E83DB10E3B1D5FF3C7"
+    },
+    {
+      "relative": "characters\\Girl_Walking.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\characters\\Girl_Walking.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\characters\\Girl_Walking.uasset",
+      "sha256": "A75CC5950DD9E6A5614FC69F9E7DCBBD0429400BF99A95387D25A1022D109342"
+    },
+    {
+      "relative": "characters\\Girl_WalkingSick.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\characters\\Girl_WalkingSick.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\characters\\Girl_WalkingSick.uasset",
+      "sha256": "E29E9B02F1F2DF232D6102527D9FB2DAA036BA79698DF2715DDD2C76EBB13F87"
+    },
+    {
+      "relative": "characters\\Girl_WalkingStop.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\characters\\Girl_WalkingStop.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\characters\\Girl_WalkingStop.uasset",
+      "sha256": "0A46BE2DC5E4B404F0A0C11CA8253294F9FFB9CAD428F5C4BB5D876886AF7A6A"
+    },
+    {
+      "relative": "characters\\Girl_WholeAnimation.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\characters\\Girl_WholeAnimation.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\characters\\Girl_WholeAnimation.uasset",
+      "sha256": "54D7EAA1AF04679B80C9B7A32DA39EEB8E9F4F4FBC4F9F811300C8E29EE88193"
+    },
+    {
+      "relative": "characters\\Girl_WholeHugging.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\characters\\Girl_WholeHugging.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\characters\\Girl_WholeHugging.uasset",
+      "sha256": "1405CB50A6A11866B69F202E8518629427FF65639B9C7AD74F61E1C81B87DC09"
+    },
+    {
+      "relative": "characters\\NewNiagaraSystem.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\characters\\NewNiagaraSystem.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\characters\\NewNiagaraSystem.uasset",
+      "sha256": "1C31A94A060B67F6441F5C15FB32A6701D748BED531FB5D1639C2616BA7EF433"
+    },
+    {
+      "relative": "characters\\NewNiagaraSystem1.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\characters\\NewNiagaraSystem1.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\characters\\NewNiagaraSystem1.uasset",
+      "sha256": "3B6E53063A82F7C8AE7CDF2B0436A2440825A46CB7AD381E9943C39197A20ECE"
+    },
+    {
+      "relative": "characters\\NewNiagaraSystem2.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\characters\\NewNiagaraSystem2.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\characters\\NewNiagaraSystem2.uasset",
+      "sha256": "AFEECF2353D3FF00D0AB25C43BB7B461E881F098EB55650F236B02D5E47654B2"
+    },
+    {
+      "relative": "characters\\boy\\boy_Anim.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\characters\\boy\\boy_Anim.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\characters\\boy\\boy_Anim.uasset",
+      "sha256": "42BD47C1166596D4DE44A4B671189C038FAFADA423428627AC07E4FBD514134A"
+    },
+    {
+      "relative": "characters\\boy\\boy_Skeleton.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\characters\\boy\\boy_Skeleton.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\characters\\boy\\boy_Skeleton.uasset",
+      "sha256": "3792C66116813433D2944DF58CC54327CC5EF6C6B01D07E7DA463107FC60CAB5"
+    },
+    {
+      "relative": "characters\\boy\\boy_stop.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\characters\\boy\\boy_stop.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\characters\\boy\\boy_stop.uasset",
+      "sha256": "D729462F3612FE6362E3382BC533CF57BAF4C2EC07A6B741D86900613D3704FB"
+    },
+    {
+      "relative": "characters\\boy\\boy.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\characters\\boy\\boy.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\characters\\boy\\boy.uasset",
+      "sha256": "EFF13ED4DEA6E1C202AA91F1EC887E18604E91F80487D2A440FCB5CE6B815A5D"
+    },
+    {
+      "relative": "characters\\doc\\doctor_Anim.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\characters\\doc\\doctor_Anim.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\characters\\doc\\doctor_Anim.uasset",
+      "sha256": "6F4C8C092D537B3D67311CE942D8D2D67C0E6F435072E2C27C577F611415A592"
+    },
+    {
+      "relative": "characters\\doc\\doctor_Skeleton.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\characters\\doc\\doctor_Skeleton.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\characters\\doc\\doctor_Skeleton.uasset",
+      "sha256": "3AA36D49707195B0DB0EBA10564EF12EF487F97A776B21BAB5C5355AF8C67E60"
+    },
+    {
+      "relative": "characters\\doc\\doctor_walking.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\characters\\doc\\doctor_walking.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\characters\\doc\\doctor_walking.uasset",
+      "sha256": "B04E88A6FB0E3E9EB9230C314E2EE06A3E7D20E2A17C84D085FDF8DC08E0AE4B"
+    },
+    {
+      "relative": "characters\\doc\\doctor.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\characters\\doc\\doctor.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\characters\\doc\\doctor.uasset",
+      "sha256": "5E585D301742AA3D820C8794A3D4AFBCF10AB80873CAB6914290932E97FAB28B"
+    },
+    {
+      "relative": "characters\\girl\\girl_Anim.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\characters\\girl\\girl_Anim.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\characters\\girl\\girl_Anim.uasset",
+      "sha256": "AC74D72482B284770FCDDBFF9568EB22A22C14638715096EF994B7AEBFE70A51"
+    },
+    {
+      "relative": "characters\\girl\\girl_Skeleton.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\characters\\girl\\girl_Skeleton.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\characters\\girl\\girl_Skeleton.uasset",
+      "sha256": "80ADC33F0894CBC24FC7EEA9FF400A1402A70909E3452E2142FB731EF1847D8E"
+    },
+    {
+      "relative": "characters\\girl\\girl_stop.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\characters\\girl\\girl_stop.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\characters\\girl\\girl_stop.uasset",
+      "sha256": "AC3E3D8578BDDD410A324A09C49EDB75D7668F7945BAB04A843E051F79DADE29"
+    },
+    {
+      "relative": "characters\\girl\\girl.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\characters\\girl\\girl.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\characters\\girl\\girl.uasset",
+      "sha256": "59462891B426F98A1AC886330E7B6B3616EE9AFD10ADE72291AABB4B13C6D75E"
+    },
+    {
+      "relative": "characters\\magician\\magician_Anim.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\characters\\magician\\magician_Anim.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\characters\\magician\\magician_Anim.uasset",
+      "sha256": "AEF16F0FBE247E87473D4B3A5C93D22E9AE3B7E021F2331C13FCE74F71DB4F04"
+    },
+    {
+      "relative": "characters\\magician\\magician_Skeleton.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\characters\\magician\\magician_Skeleton.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\characters\\magician\\magician_Skeleton.uasset",
+      "sha256": "D6EE47306703343F872612EAEDEFA3C9428CE9DFBD8AB1A373E4087DE3D875E0"
+    },
+    {
+      "relative": "characters\\magician\\magician.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\characters\\magician\\magician.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\characters\\magician\\magician.uasset",
+      "sha256": "E89D27646221CC9C4F27F358F520F3C624891325BCE775687C076ADADF7F1850"
+    },
+    {
+      "relative": "characters\\mom\\mom_Anim.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\characters\\mom\\mom_Anim.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\characters\\mom\\mom_Anim.uasset",
+      "sha256": "B41CFA0D8C454FB3A1208DA2784934CF14EB4D83A6B3CE93A3C25807758D5433"
+    },
+    {
+      "relative": "characters\\mom\\mom_Hugging.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\characters\\mom\\mom_Hugging.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\characters\\mom\\mom_Hugging.uasset",
+      "sha256": "E5CF0B946F5F625077E956A1B1D684B5749E066C2D7EACCAAA6E55D245EEC13D"
+    },
+    {
+      "relative": "characters\\mom\\mom_HuggingStop.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\characters\\mom\\mom_HuggingStop.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\characters\\mom\\mom_HuggingStop.uasset",
+      "sha256": "C0D87ABC02999C32C97F12CD2E54A736C69E3BFA3A3516A62DA8E68AE9C2307B"
+    },
+    {
+      "relative": "characters\\mom\\mom_sitting.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\characters\\mom\\mom_sitting.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\characters\\mom\\mom_sitting.uasset",
+      "sha256": "D21EC673D76E47558C78E039E7A8A3E5749FB78A5784A355A9986416AF817CDA"
+    },
+    {
+      "relative": "characters\\mom\\mom_Skeleton.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\characters\\mom\\mom_Skeleton.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\characters\\mom\\mom_Skeleton.uasset",
+      "sha256": "3B59E70FE85DF4515C260A07DC278D0199BAEFE5C1387D34FBA8E756D954B6CB"
+    },
+    {
+      "relative": "characters\\mom\\mom_walking.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\characters\\mom\\mom_walking.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\characters\\mom\\mom_walking.uasset",
+      "sha256": "72E5EBCE407C5A68DFC3946FD9E29FBA9F274026651870F68B5A09D26210DF49"
+    },
+    {
+      "relative": "characters\\mom\\mom.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\characters\\mom\\mom.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\characters\\mom\\mom.uasset",
+      "sha256": "BB4983ED1A7F64F8C31D8EB2B4729180255D4B8C170C42C9C586828BCAD2E803"
+    },
+    {
+      "relative": "meshes\\кресло.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\meshes\\кресло.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\meshes\\кресло.uasset",
+      "sha256": "9DF1C80D3DCC1DB604696C6D44B8BB6DCD82CA75E7B62C07D3D495973BDA6623"
+    },
+    {
+      "relative": "meshes\\chair.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\meshes\\chair.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\meshes\\chair.uasset",
+      "sha256": "50B8A3DC114FD8F26B9EDABC3B3032643798130820689BCFA2B008D55984C01D"
+    },
+    {
+      "relative": "meshes\\Circle_001.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\meshes\\Circle_001.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\meshes\\Circle_001.uasset",
+      "sha256": "8A8BA8B0418FAB0F1897F25A85EC021A6EF18D432F2F3F30BDEBEF47B74AA246"
+    },
+    {
+      "relative": "meshes\\Circle_002.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\meshes\\Circle_002.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\meshes\\Circle_002.uasset",
+      "sha256": "8B7AB507F9CE51B667734E8FEDD245E1FE7917E379AF2F0943D8A7585A40126A"
+    },
+    {
+      "relative": "meshes\\Circle_003.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\meshes\\Circle_003.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\meshes\\Circle_003.uasset",
+      "sha256": "AB803DA32D0ACA86491B224AD3F4F5ECF5BFB538F8F3E5DA342B2F649A53483B"
+    },
+    {
+      "relative": "meshes\\Circle_004.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\meshes\\Circle_004.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\meshes\\Circle_004.uasset",
+      "sha256": "370ED1557431DF888941BB577946450B061AA55915D4336837E6DB914A2BAE55"
+    },
+    {
+      "relative": "meshes\\Circle_005.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\meshes\\Circle_005.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\meshes\\Circle_005.uasset",
+      "sha256": "B71BE0FBABEAF8EEFE86231C840FA6D4EB16726B8FA5C6EE0ACC84D61D66B253"
+    },
+    {
+      "relative": "meshes\\Circle_006.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\meshes\\Circle_006.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\meshes\\Circle_006.uasset",
+      "sha256": "5B2EECFFE2B90814459BDCF9303CEBD2C4F4C76ABE90DEC407CD2C1B515FB8D5"
+    },
+    {
+      "relative": "meshes\\Circle_007.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\meshes\\Circle_007.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\meshes\\Circle_007.uasset",
+      "sha256": "3F8BDADE244E349CE4AC60CC6BCD0F662CDC1110FB3DF93951D155E6F473C67B"
+    },
+    {
+      "relative": "meshes\\Circle_008.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\meshes\\Circle_008.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\meshes\\Circle_008.uasset",
+      "sha256": "153E6DF0A0A56674E205F0B00E0883A864F99A263A7405B3050C9C91AF03716D"
+    },
+    {
+      "relative": "meshes\\Circle_009.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\meshes\\Circle_009.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\meshes\\Circle_009.uasset",
+      "sha256": "2D120CE0CB1967F1BE6BC200B9689551609C190A4774A15D4CD31D4B5CB567C7"
+    },
+    {
+      "relative": "meshes\\Circle_010.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\meshes\\Circle_010.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\meshes\\Circle_010.uasset",
+      "sha256": "5A70564DE8CCA2A0163E38DCB185E6C484390205ECC9FFACDBC497F7B05D731F"
+    },
+    {
+      "relative": "meshes\\Circle_011.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\meshes\\Circle_011.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\meshes\\Circle_011.uasset",
+      "sha256": "DE9A323B99429CAF2361CF9556A6BF5C299C741684ED172A037DCEED705F58F4"
+    },
+    {
+      "relative": "meshes\\Circle.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\meshes\\Circle.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\meshes\\Circle.uasset",
+      "sha256": "F98B2635927DA6C2573BAAC1EAB00D0F61CFE6CA6A31D2DE3329F543A3FDF984"
+    },
+    {
+      "relative": "meshes\\Cube_001.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\meshes\\Cube_001.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\meshes\\Cube_001.uasset",
+      "sha256": "57AB255E5B03E66FCEE049E6A96744F0E6E5334AF4EE7BC4C92FCF6700EABA72"
+    },
+    {
+      "relative": "meshes\\Cube_002.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\meshes\\Cube_002.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\meshes\\Cube_002.uasset",
+      "sha256": "C30571E1E79DBA41815E21731695C134AF1ED8750E369B3772C2D525F314C491"
+    },
+    {
+      "relative": "meshes\\Cube_003.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\meshes\\Cube_003.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\meshes\\Cube_003.uasset",
+      "sha256": "F631FB22E3FC5C031E94F5C081EF0EBCE66CB25C2CA4528864D68D7DFD5DB067"
+    },
+    {
+      "relative": "meshes\\Cube_004.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\meshes\\Cube_004.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\meshes\\Cube_004.uasset",
+      "sha256": "B59EEC4BE7C98CAFE35BA963328F4BDD1947943611522AE1316B159300E5B4FA"
+    },
+    {
+      "relative": "meshes\\Cube_005.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\meshes\\Cube_005.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\meshes\\Cube_005.uasset",
+      "sha256": "DBBF0529A1E3DBE2BE43F11A31A988143D6ECAAC9646DD6B37D54AA6BFDD2DC1"
+    },
+    {
+      "relative": "meshes\\Cube_006.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\meshes\\Cube_006.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\meshes\\Cube_006.uasset",
+      "sha256": "EB2A46FC889D771863269B8B6D38AF501CF13E566859A19AED6659856C88A001"
+    },
+    {
+      "relative": "meshes\\Cube_007.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\meshes\\Cube_007.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\meshes\\Cube_007.uasset",
+      "sha256": "6553D506C324188C7663293E00281335385E14340BDF3D6C925EE3FBA15868BA"
+    },
+    {
+      "relative": "meshes\\Cube_008.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\meshes\\Cube_008.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\meshes\\Cube_008.uasset",
+      "sha256": "A4AC691F2A5968B4FF78E72BF4039511AA1C79065EDA0A80BF48586B11294779"
+    },
+    {
+      "relative": "meshes\\Cube_009.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\meshes\\Cube_009.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\meshes\\Cube_009.uasset",
+      "sha256": "19D4C6EEF55AE93F2602D2DF596EF105C57C75F209683C0A735FAD67C04B3CC4"
+    },
+    {
+      "relative": "meshes\\Cube_010.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\meshes\\Cube_010.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\meshes\\Cube_010.uasset",
+      "sha256": "1C576BD480EB5B70B9C66C96C2D491DAF56D25A843765F74B468306F99CD7E49"
+    },
+    {
+      "relative": "meshes\\Cube_011.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\meshes\\Cube_011.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\meshes\\Cube_011.uasset",
+      "sha256": "B0053D6235DA6BD2458D8C3588F4A49463148B90C714C4CDFB20715C15D130E7"
+    },
+    {
+      "relative": "meshes\\Cube_012.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\meshes\\Cube_012.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\meshes\\Cube_012.uasset",
+      "sha256": "5CAC43FA9068F85470C3E6C1CC8ECDA16BE5374E6DB80DA510DD768C8D88E4A1"
+    },
+    {
+      "relative": "meshes\\Cube_013.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\meshes\\Cube_013.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\meshes\\Cube_013.uasset",
+      "sha256": "B7B955668C675938B6457143D8531F4D82965ED9DA92AB36E79E642EA488CEB2"
+    },
+    {
+      "relative": "meshes\\Cube_014.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\meshes\\Cube_014.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\meshes\\Cube_014.uasset",
+      "sha256": "18BAD050F3742D6C9C837B48E6C19A212A5675CF45F8F023E77706BC1B442419"
+    },
+    {
+      "relative": "meshes\\Cube.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\meshes\\Cube.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\meshes\\Cube.uasset",
+      "sha256": "E10EB0399E035FB38F36A2C5F8B4F4E2BCB54D6D81CDB7FE7CB17B509859485C"
+    },
+    {
+      "relative": "meshes\\Cylinder_001.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\meshes\\Cylinder_001.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\meshes\\Cylinder_001.uasset",
+      "sha256": "178CE7E9BEAE69D3D31AFD3C1A138BA5B2711231212950E15662F11344299FD7"
+    },
+    {
+      "relative": "meshes\\Cylinder_002.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\meshes\\Cylinder_002.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\meshes\\Cylinder_002.uasset",
+      "sha256": "671B235F65BF0A4AE10DF21EA4F8FB2F1494FE6B2E18C28F1682CB34FB2F9907"
+    },
+    {
+      "relative": "meshes\\Cylinder_003.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\meshes\\Cylinder_003.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\meshes\\Cylinder_003.uasset",
+      "sha256": "6BE9E9C8A6819ABEC78E4E77B3FE50ACA604FD5378F8A05379D988A812B026BD"
+    },
+    {
+      "relative": "meshes\\Cylinder_004.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\meshes\\Cylinder_004.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\meshes\\Cylinder_004.uasset",
+      "sha256": "8CD132D66793396806B33CC4487AB90E3C770C0116879FCAB9E90EF2AE81902E"
+    },
+    {
+      "relative": "meshes\\Cylinder_005.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\meshes\\Cylinder_005.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\meshes\\Cylinder_005.uasset",
+      "sha256": "7D967C44E617B9A944E452160D17EA857D7EF800AE49799ABB503F2EB004637D"
+    },
+    {
+      "relative": "meshes\\Cylinder_006.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\meshes\\Cylinder_006.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\meshes\\Cylinder_006.uasset",
+      "sha256": "C86D31A76B6C270FA5F417A7EEC6BAB40C08AE83684DF22A7FBEE6E38FB5D565"
+    },
+    {
+      "relative": "meshes\\Cylinder_007.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\meshes\\Cylinder_007.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\meshes\\Cylinder_007.uasset",
+      "sha256": "2A777A562EEB9CAD3D84D71E1BB7BC6FD89D1339B177CA89D3C6C8D289225CEB"
+    },
+    {
+      "relative": "meshes\\Cylinder_008.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\meshes\\Cylinder_008.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\meshes\\Cylinder_008.uasset",
+      "sha256": "916EB7732B1C414595D668747E9A6C18BCF075CFE0CE9D2E45CD85DFF7CBE1E2"
+    },
+    {
+      "relative": "meshes\\Cylinder_009.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\meshes\\Cylinder_009.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\meshes\\Cylinder_009.uasset",
+      "sha256": "CF631B73A899F402926ED715A1F3E5EB39170C7B3454576B901D6E750B7325E5"
+    },
+    {
+      "relative": "meshes\\Cylinder_010.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\meshes\\Cylinder_010.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\meshes\\Cylinder_010.uasset",
+      "sha256": "F0A5CB521517F18303B871DA500B232435545D6818654A07AC45B1DAA4A2EF3F"
+    },
+    {
+      "relative": "meshes\\Cylinder_011.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\meshes\\Cylinder_011.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\meshes\\Cylinder_011.uasset",
+      "sha256": "C9B00E4E76361D736985FF0856DA9BD924B71D52AE39F8BFECC4521258EFDF4B"
+    },
+    {
+      "relative": "meshes\\Cylinder_012.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\meshes\\Cylinder_012.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\meshes\\Cylinder_012.uasset",
+      "sha256": "083A0BE73B8B08E0D08DD20B360C903AD955C2506AE900F51627710F5805090E"
+    },
+    {
+      "relative": "meshes\\Cylinder_019.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\meshes\\Cylinder_019.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\meshes\\Cylinder_019.uasset",
+      "sha256": "A79C6518429C8BDB0FE41C5058D1D09CB00CD181961961BA13729C4D646279AE"
+    },
+    {
+      "relative": "meshes\\Cylinder_020.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\meshes\\Cylinder_020.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\meshes\\Cylinder_020.uasset",
+      "sha256": "2081D36E9169DA43CACE175679093338122F146DED23680B2A5ECFAB691F3DB9"
+    },
+    {
+      "relative": "meshes\\Cylinder.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\meshes\\Cylinder.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\meshes\\Cylinder.uasset",
+      "sha256": "EE02BE1A7FAE0194EE159E08E955DEFF8B43ED2CE4F25C07961719D7A0D700BE"
+    },
+    {
+      "relative": "meshes\\greenfloor.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\meshes\\greenfloor.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\meshes\\greenfloor.uasset",
+      "sha256": "13BF7934AF332EA829D98BB84FFFC41BECE36E0A78C70ADF4E5DA0BB818FA6A5"
+    },
+    {
+      "relative": "meshes\\Material_002.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\meshes\\Material_002.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\meshes\\Material_002.uasset",
+      "sha256": "729548DA801F6270940686D0ED44E458951A8547E805FC67F77BCB3741A93DC6"
+    },
+    {
+      "relative": "meshes\\orangefloor.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\meshes\\orangefloor.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\meshes\\orangefloor.uasset",
+      "sha256": "A540136EFA2A77A4ECA126EE7883E548E324951B8BC4C83437B067BF57784F6C"
+    },
+    {
+      "relative": "meshes\\paper_0022_roughness_1k.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\meshes\\paper_0022_roughness_1k.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\meshes\\paper_0022_roughness_1k.uasset",
+      "sha256": "381B591345B22E09BAB986DA86C73F634C40D523FE9FDFDFFFAB7EBAC2D9B9FB"
+    },
+    {
+      "relative": "meshes\\Plane_001.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\meshes\\Plane_001.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\meshes\\Plane_001.uasset",
+      "sha256": "6DA081092ADE7CE060E81F2CE4D25E335D19FAFF6AEFA54F658BBA9F4D7F9B21"
+    },
+    {
+      "relative": "meshes\\Plane_002.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\meshes\\Plane_002.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\meshes\\Plane_002.uasset",
+      "sha256": "1A4B6E7392BA1999D9CD5C0FE04CD805A02396463118BD56E1781692E7DF1664"
+    },
+    {
+      "relative": "meshes\\Plane_003.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\meshes\\Plane_003.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\meshes\\Plane_003.uasset",
+      "sha256": "9E6B8C09D01768626E776DE08A803696AE23CFE043E92A932C2E575284A8DDE7"
+    },
+    {
+      "relative": "meshes\\Plane_004.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\meshes\\Plane_004.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\meshes\\Plane_004.uasset",
+      "sha256": "DE37373FA6A49709CE1B534D9C7B0EA75A4A72E2DE154FE0C213F7C98D55B275"
+    },
+    {
+      "relative": "meshes\\Plane_005.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\meshes\\Plane_005.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\meshes\\Plane_005.uasset",
+      "sha256": "D401EA1F36318DA29A4B4031F6E5DCA0465DEFF12B3A56319DF9972CFE02D68D"
+    },
+    {
+      "relative": "meshes\\Plane_006.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\meshes\\Plane_006.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\meshes\\Plane_006.uasset",
+      "sha256": "B833254F38D4E23D96AD841D118E42497118382B2E3EEC806574CA8DDD605BDD"
+    },
+    {
+      "relative": "meshes\\Plane_007.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\meshes\\Plane_007.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\meshes\\Plane_007.uasset",
+      "sha256": "98C9D06DDAF9F04CB60C7D9EAF960C53AAA610DB25AB7864E02B30F2B72C36C8"
+    },
+    {
+      "relative": "meshes\\Plane_008.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\meshes\\Plane_008.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\meshes\\Plane_008.uasset",
+      "sha256": "62B4217F96F54C360B5586B891159136B65F898A404AF541523926553E99E9BB"
+    },
+    {
+      "relative": "meshes\\Plane_009.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\meshes\\Plane_009.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\meshes\\Plane_009.uasset",
+      "sha256": "67D685AE15FF2D58FFB18801A4DFF0835CF50223A3EAC0627AEBA85B2088E654"
+    },
+    {
+      "relative": "meshes\\Plane_010.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\meshes\\Plane_010.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\meshes\\Plane_010.uasset",
+      "sha256": "EEBAD65FD93FB2F211636CEE77CA3CB48A60C330FE8EC9F03E40E10F79B44F06"
+    },
+    {
+      "relative": "meshes\\Plane_011.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\meshes\\Plane_011.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\meshes\\Plane_011.uasset",
+      "sha256": "03A0CE8ED80FC46480D12BB636D197BDFCDD8E40EAC2882FFEE26422BBF5017E"
+    },
+    {
+      "relative": "meshes\\Plane_015.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\meshes\\Plane_015.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\meshes\\Plane_015.uasset",
+      "sha256": "FF75DEBB8BD52A164EA7EB8D9572F3756740172CA96A422F9AA5926A89C3853B"
+    },
+    {
+      "relative": "meshes\\Plane_016.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\meshes\\Plane_016.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\meshes\\Plane_016.uasset",
+      "sha256": "B616FE9ECD29F19F41C02A7C475D519DAB7EF5AA13663DC98E66685BB7F062D0"
+    },
+    {
+      "relative": "meshes\\Plane_017.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\meshes\\Plane_017.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\meshes\\Plane_017.uasset",
+      "sha256": "8711238DAE38E6E58CB7D4FEBE04B440CB6A20CB5E3371F50011EFBA2A1BCE06"
+    },
+    {
+      "relative": "meshes\\Plane_018.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\meshes\\Plane_018.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\meshes\\Plane_018.uasset",
+      "sha256": "6FAD9C3E98266708AD6E4F0DDDCB99CA38219AFDEB1045C7824583B044861FF9"
+    },
+    {
+      "relative": "meshes\\Plane_019.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\meshes\\Plane_019.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\meshes\\Plane_019.uasset",
+      "sha256": "94C8DEDE922828454378E4742C993D02E023DAEF42A9AC6A3AB696E9F46C9685"
+    },
+    {
+      "relative": "meshes\\Plane_022.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\meshes\\Plane_022.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\meshes\\Plane_022.uasset",
+      "sha256": "8981E60D2944601D47EE737482AADC5B6722605FF2C86CCF93F8F242E0C32FA8"
+    },
+    {
+      "relative": "meshes\\Plane_024.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\meshes\\Plane_024.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\meshes\\Plane_024.uasset",
+      "sha256": "339A7E77A4052E63687564D72216BF211A2866D0F8305B972136EE65949C2CF4"
+    },
+    {
+      "relative": "meshes\\Plane_025.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\meshes\\Plane_025.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\meshes\\Plane_025.uasset",
+      "sha256": "0BE93BA97B0FEBF12135F7636653E074F510E2DD471797EE4A4EF17CC1C81A9A"
+    },
+    {
+      "relative": "meshes\\Plane_026.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\meshes\\Plane_026.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\meshes\\Plane_026.uasset",
+      "sha256": "1AD6C04C867B74B6AF0EAEE2A9204E192611D17B207184BF99B81C58F3B5F77F"
+    },
+    {
+      "relative": "meshes\\Plane_027.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\meshes\\Plane_027.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\meshes\\Plane_027.uasset",
+      "sha256": "3FA854B291A741110DBA612CCD1A4AFCE88C36E00C7C0607F7CD67CAE7494218"
+    },
+    {
+      "relative": "meshes\\Plane_028.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\meshes\\Plane_028.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\meshes\\Plane_028.uasset",
+      "sha256": "E8FAB895C35A2E91F1ED71DEFEDC62F1A1DDF0B7B06D14F79E7CFC10F17FADAA"
+    },
+    {
+      "relative": "meshes\\Plane_032.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\meshes\\Plane_032.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\meshes\\Plane_032.uasset",
+      "sha256": "5E2B2BBA5EFB787CCBB72B8A0BEF1BB4918D8925D734B6991007D72929DEA31D"
+    },
+    {
+      "relative": "meshes\\Plane_035.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\meshes\\Plane_035.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\meshes\\Plane_035.uasset",
+      "sha256": "C6D603A2A766750CCC8CCF5AFEBFA3324426B0BC28200DCD6930306EFDB928B4"
+    },
+    {
+      "relative": "meshes\\Plane_036.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\meshes\\Plane_036.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\meshes\\Plane_036.uasset",
+      "sha256": "770BDCFEEA9D09E41CA78A98F195A840B645E7FDD07E2C13294D30FACE865A45"
+    },
+    {
+      "relative": "meshes\\Plane_037.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\meshes\\Plane_037.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\meshes\\Plane_037.uasset",
+      "sha256": "D03604F27FAFA231D5399D14881D341F163693A5E5BC961FAD6BE48C40108A8C"
+    },
+    {
+      "relative": "meshes\\Plane_038.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\meshes\\Plane_038.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\meshes\\Plane_038.uasset",
+      "sha256": "4B9CD5BACB89019F0813B0ED9037D609E5CAEDB3D31E439AD565C643C76D1E06"
+    },
+    {
+      "relative": "meshes\\Plane_039.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\meshes\\Plane_039.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\meshes\\Plane_039.uasset",
+      "sha256": "C749025C00E4F7CA8CB3D92EEA2583C7BB2DE8C9F2C966D90CDE494AF2A99AA8"
+    },
+    {
+      "relative": "meshes\\Plane_040.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\meshes\\Plane_040.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\meshes\\Plane_040.uasset",
+      "sha256": "6E4DC4D42A291CA35B3CD427F9D36D7E6E0759B1390805E51B6C8EECECB164EA"
+    },
+    {
+      "relative": "meshes\\Plane_041.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\meshes\\Plane_041.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\meshes\\Plane_041.uasset",
+      "sha256": "672404D7FBF0D99886D110D84058AC9291DBB706F9D998CDF7C964D0A8A01E46"
+    },
+    {
+      "relative": "meshes\\Plane_042.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\meshes\\Plane_042.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\meshes\\Plane_042.uasset",
+      "sha256": "23759477F2E574B85D8461AE6B0F507E5CCEBAE92BE699023302D3FE0C165673"
+    },
+    {
+      "relative": "meshes\\Plane_046.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\meshes\\Plane_046.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\meshes\\Plane_046.uasset",
+      "sha256": "A25C21091308418C3ADBDA0E8CF4541AD5A627985971B51E2B23CEDD335314D6"
+    },
+    {
+      "relative": "meshes\\Plane.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\meshes\\Plane.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\meshes\\Plane.uasset",
+      "sha256": "F0E578AEA06198255567A537C436BE759F7DB6807A4AF655AC3E7148E9629C21"
+    },
+    {
+      "relative": "meshes\\purplefloor_001.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\meshes\\purplefloor_001.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\meshes\\purplefloor_001.uasset",
+      "sha256": "4F797F20593415ECC69304A58F2088B54F858D3F3D6009FECC5959E0E6AB9A65"
+    },
+    {
+      "relative": "meshes\\redfloor.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\meshes\\redfloor.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\meshes\\redfloor.uasset",
+      "sha256": "4CBC1780DD36EDF938EADB86403AB0115D7B3073F34A0D0386F9A561483DEEC2"
+    },
+    {
+      "relative": "meshes\\Sphere_001.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\meshes\\Sphere_001.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\meshes\\Sphere_001.uasset",
+      "sha256": "4C6526B7E88471B42732D5FCD445C516059AF7849DADC72E3AC0754E92060B7A"
+    },
+    {
+      "relative": "meshes\\Sphere.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\meshes\\Sphere.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\meshes\\Sphere.uasset",
+      "sha256": "FEAC13D465D4D841CC9AF3534CF54623E04601715C72C54BB1095E3855892B0A"
+    },
+    {
+      "relative": "meshes\\yellowfloor.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\meshes\\yellowfloor.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\meshes\\yellowfloor.uasset",
+      "sha256": "9FE4F9222F7564564584CBA642A6D2020495AB14C56F1ABA632C995ACCED85C8"
+    },
+    {
+      "relative": "meshescopy\\Cube_010.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\meshescopy\\Cube_010.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\meshescopy\\Cube_010.uasset",
+      "sha256": "4F37949CE71DB7F7D8E13C8638CF04F884A42F31B0F7E012D564097F423E002A"
+    },
+    {
+      "relative": "meshescopy\\Plane.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\meshescopy\\Plane.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\meshescopy\\Plane.uasset",
+      "sha256": "05B20D28E2622A18C2787CD001185C42CABE509CD7B2E5C610D86645C315D137"
+    },
+    {
+      "relative": "meshescopy\\stars.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\meshescopy\\stars.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\meshescopy\\stars.uasset",
+      "sha256": "C5A16491836018733D346DD7BEF4EB87A94AD8161AB89E77BF744BFF258C4054"
+    },
+    {
+      "relative": "meshescopy\\table.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\meshescopy\\table.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\meshescopy\\table.uasset",
+      "sha256": "3B45910791010799F3A5EAB74BFD72E092B3313124EA4B2ABBC06E97F7132729"
+    },
+    {
+      "relative": "MM\\line.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\MM\\line.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\MM\\line.uasset",
+      "sha256": "61C23635AABA508F2573CA232D94A59618C6C0820921B744B88EB0BD66A751DA"
+    },
+    {
+      "relative": "MM\\MI_Basecolor_blue.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\MM\\MI_Basecolor_blue.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\MM\\MI_Basecolor_blue.uasset",
+      "sha256": "9D775F1A60C317D7B4CB20F305495DE379EF0DC52F9F7112BA6DA21C54C8D1D0"
+    },
+    {
+      "relative": "MM\\MI_Basecolor_green.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\MM\\MI_Basecolor_green.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\MM\\MI_Basecolor_green.uasset",
+      "sha256": "602BAA9459C5563D9765F8A76D2FA5D21926B752BE32F724D5D5C474B915D78B"
+    },
+    {
+      "relative": "MM\\MI_Basecolor_lightblue.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\MM\\MI_Basecolor_lightblue.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\MM\\MI_Basecolor_lightblue.uasset",
+      "sha256": "0C14E6CF7C16F945AA8323C2E2AE32758F56A110074631AC7C422B246042F28E"
+    },
+    {
+      "relative": "MM\\MI_Basecolor_orange.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\MM\\MI_Basecolor_orange.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\MM\\MI_Basecolor_orange.uasset",
+      "sha256": "A84106FE7647AF19C20931CB21A4916304746005F8C35770724A0449C98EBFC7"
+    },
+    {
+      "relative": "MM\\MI_Basecolor_purple.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\MM\\MI_Basecolor_purple.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\MM\\MI_Basecolor_purple.uasset",
+      "sha256": "2EBFB906A3CBD5844403B20018804D48A8FB6C65FAF0C1166356AF7006FC1155"
+    },
+    {
+      "relative": "MM\\MI_Basecolor_red.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\MM\\MI_Basecolor_red.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\MM\\MI_Basecolor_red.uasset",
+      "sha256": "7994320CD8501F5E95317709CD527231C8B4C7091E64BCA0FE756B2FD648FB50"
+    },
+    {
+      "relative": "MM\\MI_Basecolor_yellow.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\MM\\MI_Basecolor_yellow.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\MM\\MI_Basecolor_yellow.uasset",
+      "sha256": "BCC2AF0B6B747097F77F3F1C42FBA20D2F8A739554818C09DED58E7F8075EED7"
+    },
+    {
+      "relative": "MM\\MI_blanket_doct.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\MM\\MI_blanket_doct.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\MM\\MI_blanket_doct.uasset",
+      "sha256": "B9804BCEE3711893B93164D2842D9DF663B6629604D1C6F3BAAA0E4BE558891F"
+    },
+    {
+      "relative": "MM\\MI_blanket_ent.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\MM\\MI_blanket_ent.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\MM\\MI_blanket_ent.uasset",
+      "sha256": "58B40B9B368E894BDDFEE7823187460C0D0121158CA5531179D5D97FCB91BABE"
+    },
+    {
+      "relative": "MM\\MI_blanket_fam.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\MM\\MI_blanket_fam.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\MM\\MI_blanket_fam.uasset",
+      "sha256": "DB3CD57393D4FD8FCBF628B657CE282D91D51C4EF4C8C05DEA07A33CDDDCB101"
+    },
+    {
+      "relative": "MM\\MI_Blanket_mag1.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\MM\\MI_Blanket_mag1.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\MM\\MI_Blanket_mag1.uasset",
+      "sha256": "8C98EEC1463773A698AD00EFE4E0E72A4D697FB13A212BAB72F908C4141B8C8D"
+    },
+    {
+      "relative": "MM\\MI_blanket_money.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\MM\\MI_blanket_money.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\MM\\MI_blanket_money.uasset",
+      "sha256": "5DE9CD9CB1DEE9C31C11F71AE486A97FF7FBCE90DC6172576B3A7460A2BF9477"
+    },
+    {
+      "relative": "MM\\MI_blanket_work.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\MM\\MI_blanket_work.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\MM\\MI_blanket_work.uasset",
+      "sha256": "2D6356CEC37B7EB7CED3BA5E8C5EB2EEF6B323F26553BA41BD6A84C07B93F4D2"
+    },
+    {
+      "relative": "MM\\MI_floor_doctor.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\MM\\MI_floor_doctor.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\MM\\MI_floor_doctor.uasset",
+      "sha256": "6775DEE275584F6BAE8392626B0A6E49AF2EE3B1C6286F6A8CC4D5C2CB9112A0"
+    },
+    {
+      "relative": "MM\\MI_floor_ent.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\MM\\MI_floor_ent.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\MM\\MI_floor_ent.uasset",
+      "sha256": "9FBB8DA404CDDD6A099E8C4D8958CC350BBED76B9EF27C4F06981860E17E6912"
+    },
+    {
+      "relative": "MM\\MI_floor_fam.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\MM\\MI_floor_fam.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\MM\\MI_floor_fam.uasset",
+      "sha256": "4E7E50DE233A8041E51BA058DF13631B56E0720D05F829BDB89F05DB392F1718"
+    },
+    {
+      "relative": "MM\\MI_floor_home.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\MM\\MI_floor_home.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\MM\\MI_floor_home.uasset",
+      "sha256": "0B3FF03DE89C8E80D855382F1169275DCD26DA4B21EF6444BCEB82AF13D0C9E5"
+    },
+    {
+      "relative": "MM\\MI_floor_magician.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\MM\\MI_floor_magician.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\MM\\MI_floor_magician.uasset",
+      "sha256": "D18B0A5B0F438EF7FA0437B70BFC958B3ACA847CBADCC503E6BD04203B3A1F65"
+    },
+    {
+      "relative": "MM\\MI_floor_raibow.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\MM\\MI_floor_raibow.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\MM\\MI_floor_raibow.uasset",
+      "sha256": "7DF9279A4DB829A62BA244D0092E22058987F296883DE677D97FAC17C92CF462"
+    },
+    {
+      "relative": "MM\\MI_floor_work.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\MM\\MI_floor_work.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\MM\\MI_floor_work.uasset",
+      "sha256": "CACB50366C733D8A1C490294AB396899B1473770F63FE3D492F72609F7D1ED6D"
+    },
+    {
+      "relative": "MM\\MM_Basecolor_White.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\MM\\MM_Basecolor_White.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\MM\\MM_Basecolor_White.uasset",
+      "sha256": "CE783CB2587819F9A778EC95690BE558DC4E397C8368023F5BA36475979D6578"
+    },
+    {
+      "relative": "MM\\MM_Basecolor.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\MM\\MM_Basecolor.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\MM\\MM_Basecolor.uasset",
+      "sha256": "F81564A21764ABC0C4E051C5D9ACF13386D30F44DB536C08C15982191363431D"
+    },
+    {
+      "relative": "MM\\MM_Black.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\MM\\MM_Black.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\MM\\MM_Black.uasset",
+      "sha256": "5B0A8032D08C76BE61E60D320A6C5DBBB00F5FEF1FE47CF19D14A38AD60DB227"
+    },
+    {
+      "relative": "MM\\MM_blanket.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\MM\\MM_blanket.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\MM\\MM_blanket.uasset",
+      "sha256": "7B6218A3C398E882C5D297D13E2990BD12E3F36CFA49E9AACA31D3BD58E1FEF4"
+    },
+    {
+      "relative": "MM\\MM_floor.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\MM\\MM_floor.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\MM\\MM_floor.uasset",
+      "sha256": "DF951674707AFBF8A05FAE162EA21B570010EBDE0666B8F92FEE440FA976C5E7"
+    },
+    {
+      "relative": "MM\\MM_stars.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\MM\\MM_stars.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\MM\\MM_stars.uasset",
+      "sha256": "7A82F41545920D9C6D8D9A1A3DD910C5120F5F5F7A2241DFA7E2634F5FD384B0"
+    },
+    {
+      "relative": "MM\\MM_Transparent.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\MM\\MM_Transparent.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\MM\\MM_Transparent.uasset",
+      "sha256": "43119BFF79751E0C11B9482BEE353F31F93DE6B7A1B1FCA8CAEAAD494231CD66"
+    },
+    {
+      "relative": "textures\\blanketentertainment.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\textures\\blanketentertainment.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\textures\\blanketentertainment.uasset",
+      "sha256": "C06E23B28CD5A11E01559A875F569277B126EAECD412DD5CC89798A5FB8727DC"
+    },
+    {
+      "relative": "textures\\blanketfamily.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\textures\\blanketfamily.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\textures\\blanketfamily.uasset",
+      "sha256": "17A3B2C5AED3E467E5C995B76976DECA989CAF420D5ADB5B42AF04DC0FB1E276"
+    },
+    {
+      "relative": "textures\\blanketfree.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\textures\\blanketfree.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\textures\\blanketfree.uasset",
+      "sha256": "F4C6BEEFDE3EDB0CC9CF24AE35B5A7F9C467B1380B47EB2DC3A09FD35FDE4823"
+    },
+    {
+      "relative": "textures\\blankethome.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\textures\\blankethome.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\textures\\blankethome.uasset",
+      "sha256": "153BC980A14F1176C5D95BC6E694E185AB152D3015E1404F14B4B89AFE4BA908"
+    },
+    {
+      "relative": "textures\\blanketmagician.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\textures\\blanketmagician.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\textures\\blanketmagician.uasset",
+      "sha256": "61D798FE38EC0D1AC3CDD7404D799416FFF8EF29967FE6B8ED1EECE210233E97"
+    },
+    {
+      "relative": "textures\\blanketmoney.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\textures\\blanketmoney.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\textures\\blanketmoney.uasset",
+      "sha256": "8400070B8337CCF613EE6B510428F4DD141908EFE527E81F9D92DB1D8D5A9FBF"
+    },
+    {
+      "relative": "textures\\blanketwork.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\textures\\blanketwork.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\textures\\blanketwork.uasset",
+      "sha256": "A886D7F54C8F3D462846A59C881ED0BB2CABAEECD6B6B968077674BF99516512"
+    },
+    {
+      "relative": "textures\\bluefloorcolor.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\textures\\bluefloorcolor.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\textures\\bluefloorcolor.uasset",
+      "sha256": "C0F75D012FBB3CC369F690C27A44C0CEEC0C52E2090EEEFBC0F06DE355871DFD"
+    },
+    {
+      "relative": "textures\\greenfloorcolor.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\textures\\greenfloorcolor.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\textures\\greenfloorcolor.uasset",
+      "sha256": "93288CA26734D268D596855366BA69DCAC4DBBC2ED0D8EC8A8C8B636CF9E88A3"
+    },
+    {
+      "relative": "textures\\lightbluefloorcolor.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\textures\\lightbluefloorcolor.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\textures\\lightbluefloorcolor.uasset",
+      "sha256": "54C923AD348A3C1978B9C921AECDE8B25CD74F1691A08FAFB8FBA8196A1C087B"
+    },
+    {
+      "relative": "textures\\Material-60-A_AmbientOcclusion.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\textures\\Material-60-A_AmbientOcclusion.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\textures\\Material-60-A_AmbientOcclusion.uasset",
+      "sha256": "B70534EB464325173AC31DD3532B866EBF672E2A676A7F683A5562E0E5E6B2BE"
+    },
+    {
+      "relative": "textures\\Material-60-A_BaseColor.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\textures\\Material-60-A_BaseColor.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\textures\\Material-60-A_BaseColor.uasset",
+      "sha256": "709769000354885A15AE785B2627CB37E96E0B676F79F7A0A1292F3A61D64DD6"
+    },
+    {
+      "relative": "textures\\Material-60-A_Metallic.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\textures\\Material-60-A_Metallic.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\textures\\Material-60-A_Metallic.uasset",
+      "sha256": "5DAE927382AC4D12BB846179BFABF9D3A67E4F4A1F73435824C1DCF6EDA829C8"
+    },
+    {
+      "relative": "textures\\Material-60-A_Normal.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\textures\\Material-60-A_Normal.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\textures\\Material-60-A_Normal.uasset",
+      "sha256": "7695311785BCBEC29725DF9FC7AD6FABC845E29DAACC3643E62DE37B74365DE9"
+    },
+    {
+      "relative": "textures\\Material-60-A_Roughness.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\textures\\Material-60-A_Roughness.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\textures\\Material-60-A_Roughness.uasset",
+      "sha256": "9BD6C42FFC0763D1144D3D03102A69684A50A4E6BFF1A954AB92B7BB1CBBE425"
+    },
+    {
+      "relative": "textures\\orangefloorcolor.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\textures\\orangefloorcolor.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\textures\\orangefloorcolor.uasset",
+      "sha256": "30848F601F5D9EBF7CECE2BB3D775512E5E0CF16C31C252A4D06CBBC3F125C8B"
+    },
+    {
+      "relative": "textures\\paperfolded_ao.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\textures\\paperfolded_ao.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\textures\\paperfolded_ao.uasset",
+      "sha256": "7575244A87436486830EE459510600CBB74565406047793C9DF6B0170943FC50"
+    },
+    {
+      "relative": "textures\\paperfolded_color.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\textures\\paperfolded_color.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\textures\\paperfolded_color.uasset",
+      "sha256": "B71E48B3B512023C910459C31D9D6A170A848C0DB0DE394AEFF210B50E92F562"
+    },
+    {
+      "relative": "textures\\paperfolded_normale.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\textures\\paperfolded_normale.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\textures\\paperfolded_normale.uasset",
+      "sha256": "0C6BB90323390FCA5BA2F8901FD281A9302CFAB27DC0757FAF59DEA49CA06EF6"
+    },
+    {
+      "relative": "textures\\paperfolded_roughness.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\textures\\paperfolded_roughness.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\textures\\paperfolded_roughness.uasset",
+      "sha256": "DC668B484598727A6C548A818E9465E8114449407D946C39D9EB6AEB9BFDBCC1"
+    },
+    {
+      "relative": "textures\\purplefloorcolor.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\textures\\purplefloorcolor.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\textures\\purplefloorcolor.uasset",
+      "sha256": "C912FB2CB6496489C7B5EAC5E16975CB98333183DD09972E16F5A40066E9EDCD"
+    },
+    {
+      "relative": "textures\\rainbowfloorcolor.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\textures\\rainbowfloorcolor.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\textures\\rainbowfloorcolor.uasset",
+      "sha256": "E0FC1F0B9DC68563EC8A053FBE2EFB53176077A8A6F62AB9164AE6B2227C36BA"
+    },
+    {
+      "relative": "textures\\redfloorcolor.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\textures\\redfloorcolor.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\textures\\redfloorcolor.uasset",
+      "sha256": "3E1001FDE56C5645BC2BE491360DE91EF65176CAC2D9C47D2696F5C94B7B48C2"
+    },
+    {
+      "relative": "textures\\yellowfloorcolor.uasset",
+      "source": "D:\\дела\\учеба на гд\\1.3\\poka\\Content\\textures\\yellowfloorcolor.uasset",
+      "destination": "C:\\Users\\Admin\\Documents\\Unreal Projects\\PokaDerzhitsa\\Content\\textures\\yellowfloorcolor.uasset",
+      "sha256": "57585BC725F9415F068B785756F68C15FE17DD410EB5F13426C1ADCDA2158F9C"
+    }
+  ]
+}

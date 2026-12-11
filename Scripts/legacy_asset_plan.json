@@ -1,0 +1,1087 @@
+[
+  {
+    "source": "/Game/2_1DYING",
+    "destination": "/Game/Art/Legacy56/Cinematics/2_1DYING",
+    "category": "Cinematics"
+  },
+  {
+    "source": "/Game/2_1JUSTWORKING",
+    "destination": "/Game/Art/Legacy56/Cinematics/2_1JUSTWORKING",
+    "category": "Cinematics"
+  },
+  {
+    "source": "/Game/2_1TALKINGTODOCTOR",
+    "destination": "/Game/Art/Legacy56/Cinematics/2_1TALKINGTODOCTOR",
+    "category": "Cinematics"
+  },
+  {
+    "source": "/Game/2_1WITHFRIENDS",
+    "destination": "/Game/Art/Legacy56/Cinematics/2_1WITHFRIENDS",
+    "category": "Cinematics"
+  },
+  {
+    "source": "/Game/2_1WORKWORKWORK",
+    "destination": "/Game/Art/Legacy56/Cinematics/2_1WORKWORKWORK",
+    "category": "Cinematics"
+  },
+  {
+    "source": "/Game/2_DOCTOR1GAMEPLAY",
+    "destination": "/Game/Art/Legacy56/Cinematics/2_DOCTOR1GAMEPLAY",
+    "category": "Cinematics"
+  },
+  {
+    "source": "/Game/4END",
+    "destination": "/Game/Art/Legacy56/Cinematics/4END",
+    "category": "Cinematics"
+  },
+  {
+    "source": "/Game/4MAGICIAN",
+    "destination": "/Game/Art/Legacy56/Cinematics/4MAGICIAN",
+    "category": "Cinematics"
+  },
+  {
+    "source": "/Game/4PARTY",
+    "destination": "/Game/Art/Legacy56/Cinematics/4PARTY",
+    "category": "Cinematics"
+  },
+  {
+    "source": "/Game/chair2",
+    "destination": "/Game/Art/Legacy56/StaticMeshes/chair2",
+    "category": "StaticMeshes"
+  },
+  {
+    "source": "/Game/famtorainbowtodoc",
+    "destination": "/Game/Art/Legacy56/Cinematics/famtorainbowtodoc",
+    "category": "Cinematics"
+  },
+  {
+    "source": "/Game/NewLevelSequence",
+    "destination": "/Game/Art/Legacy56/Cinematics/NewLevelSequence",
+    "category": "Cinematics"
+  },
+  {
+    "source": "/Game/NewLevelSequence1",
+    "destination": "/Game/Art/Legacy56/Cinematics/NewLevelSequence1",
+    "category": "Cinematics"
+  },
+  {
+    "source": "/Game/NewLevelSequence10",
+    "destination": "/Game/Art/Legacy56/Cinematics/NewLevelSequence10",
+    "category": "Cinematics"
+  },
+  {
+    "source": "/Game/NewLevelSequence11",
+    "destination": "/Game/Art/Legacy56/Cinematics/NewLevelSequence11",
+    "category": "Cinematics"
+  },
+  {
+    "source": "/Game/NewLevelSequence2",
+    "destination": "/Game/Art/Legacy56/Cinematics/NewLevelSequence2",
+    "category": "Cinematics"
+  },
+  {
+    "source": "/Game/NewLevelSequence3",
+    "destination": "/Game/Art/Legacy56/Cinematics/NewLevelSequence3",
+    "category": "Cinematics"
+  },
+  {
+    "source": "/Game/NewLevelSequence4",
+    "destination": "/Game/Art/Legacy56/Cinematics/NewLevelSequence4",
+    "category": "Cinematics"
+  },
+  {
+    "source": "/Game/NewLevelSequence5",
+    "destination": "/Game/Art/Legacy56/Cinematics/NewLevelSequence5",
+    "category": "Cinematics"
+  },
+  {
+    "source": "/Game/NewLevelSequence6",
+    "destination": "/Game/Art/Legacy56/Cinematics/NewLevelSequence6",
+    "category": "Cinematics"
+  },
+  {
+    "source": "/Game/NewLevelSequence7",
+    "destination": "/Game/Art/Legacy56/Cinematics/NewLevelSequence7",
+    "category": "Cinematics"
+  },
+  {
+    "source": "/Game/NewLevelSequence8",
+    "destination": "/Game/Art/Legacy56/Cinematics/NewLevelSequence8",
+    "category": "Cinematics"
+  },
+  {
+    "source": "/Game/NewLevelSequence9",
+    "destination": "/Game/Art/Legacy56/Cinematics/NewLevelSequence9",
+    "category": "Cinematics"
+  },
+  {
+    "source": "/Game/Plane_001",
+    "destination": "/Game/Art/Legacy56/StaticMeshes/Plane_001",
+    "category": "StaticMeshes"
+  },
+  {
+    "source": "/Game/Plane_005",
+    "destination": "/Game/Art/Legacy56/StaticMeshes/Plane_005",
+    "category": "StaticMeshes"
+  },
+  {
+    "source": "/Game/Plane",
+    "destination": "/Game/Art/Legacy56/StaticMeshes/Plane",
+    "category": "StaticMeshes"
+  },
+  {
+    "source": "/Game/SITTINGATHOME",
+    "destination": "/Game/Art/Legacy56/Cinematics/SITTINGATHOME",
+    "category": "Cinematics"
+  },
+  {
+    "source": "/Game/Stray-Kids-스트레이-키즈-Sunshine-Instrumental-Remake_Cue",
+    "destination": "/Game/Art/Legacy56/Audio/Stray-Kids-스트레이-키즈-Sunshine-Instrumental-Remake_Cue",
+    "category": "Audio"
+  },
+  {
+    "source": "/Game/Stray-Kids-스트레이-키즈-Sunshine-Instrumental-Remake",
+    "destination": "/Game/Art/Legacy56/Audio/Stray-Kids-스트레이-키즈-Sunshine-Instrumental-Remake",
+    "category": "Audio"
+  },
+  {
+    "source": "/Game/WALKINGTODOCTOR",
+    "destination": "/Game/Art/Legacy56/Cinematics/WALKINGTODOCTOR",
+    "category": "Cinematics"
+  },
+  {
+    "source": "/Game/characters/FINALGIRLANIMATIONS2_Anim1",
+    "destination": "/Game/Art/Legacy56/Animations/characters/FINALGIRLANIMATIONS2_Anim1",
+    "category": "Animations"
+  },
+  {
+    "source": "/Game/characters/FINALGIRLANIMATIONS2_Anim2",
+    "destination": "/Game/Art/Legacy56/Animations/characters/FINALGIRLANIMATIONS2_Anim2",
+    "category": "Animations"
+  },
+  {
+    "source": "/Game/characters/FINALGIRLANIMATIONS2_Anim3",
+    "destination": "/Game/Art/Legacy56/Animations/characters/FINALGIRLANIMATIONS2_Anim3",
+    "category": "Animations"
+  },
+  {
+    "source": "/Game/characters/FINALGIRLANIMATIONS2_Skeleton",
+    "destination": "/Game/Art/Legacy56/Skeletons/characters/FINALGIRLANIMATIONS2_Skeleton",
+    "category": "Skeletons"
+  },
+  {
+    "source": "/Game/characters/FINALGIRLANIMATIONS2",
+    "destination": "/Game/Art/Legacy56/SkeletalMeshes/characters/FINALGIRLANIMATIONS2",
+    "category": "SkeletalMeshes"
+  },
+  {
+    "source": "/Game/characters/FINALGIRLDYING",
+    "destination": "/Game/Art/Legacy56/Animations/characters/FINALGIRLDYING",
+    "category": "Animations"
+  },
+  {
+    "source": "/Game/characters/FINALGIRLMESH",
+    "destination": "/Game/characters/FINALGIRLMESH",
+    "category": "Redirector"
+  },
+  {
+    "source": "/Game/characters/Girl_HuggingEnd",
+    "destination": "/Game/Art/Legacy56/Animations/characters/Girl_HuggingEnd",
+    "category": "Animations"
+  },
+  {
+    "source": "/Game/characters/Girl_HuggingStart",
+    "destination": "/Game/Art/Legacy56/Animations/characters/Girl_HuggingStart",
+    "category": "Animations"
+  },
+  {
+    "source": "/Game/characters/Girl_Idle",
+    "destination": "/Game/Art/Legacy56/Animations/characters/Girl_Idle",
+    "category": "Animations"
+  },
+  {
+    "source": "/Game/characters/Girl_SittingEnd",
+    "destination": "/Game/Art/Legacy56/Animations/characters/Girl_SittingEnd",
+    "category": "Animations"
+  },
+  {
+    "source": "/Game/characters/Girl_SittingIdle",
+    "destination": "/Game/Art/Legacy56/Animations/characters/Girl_SittingIdle",
+    "category": "Animations"
+  },
+  {
+    "source": "/Game/characters/Girl_SittingIdle1",
+    "destination": "/Game/Art/Legacy56/Animations/characters/Girl_SittingIdle1",
+    "category": "Animations"
+  },
+  {
+    "source": "/Game/characters/Girl_SittingIdle2",
+    "destination": "/Game/Art/Legacy56/Animations/characters/Girl_SittingIdle2",
+    "category": "Animations"
+  },
+  {
+    "source": "/Game/characters/Girl_SittingStart",
+    "destination": "/Game/Art/Legacy56/Animations/characters/Girl_SittingStart",
+    "category": "Animations"
+  },
+  {
+    "source": "/Game/characters/Girl_Walking",
+    "destination": "/Game/Art/Legacy56/Animations/characters/Girl_Walking",
+    "category": "Animations"
+  },
+  {
+    "source": "/Game/characters/Girl_WalkingSick",
+    "destination": "/Game/Art/Legacy56/Animations/characters/Girl_WalkingSick",
+    "category": "Animations"
+  },
+  {
+    "source": "/Game/characters/Girl_WalkingStop",
+    "destination": "/Game/Art/Legacy56/Animations/characters/Girl_WalkingStop",
+    "category": "Animations"
+  },
+  {
+    "source": "/Game/characters/Girl_WholeAnimation",
+    "destination": "/Game/Art/Legacy56/Animations/characters/Girl_WholeAnimation",
+    "category": "Animations"
+  },
+  {
+    "source": "/Game/characters/Girl_WholeHugging",
+    "destination": "/Game/Art/Legacy56/Animations/characters/Girl_WholeHugging",
+    "category": "Animations"
+  },
+  {
+    "source": "/Game/characters/NewNiagaraSystem",
+    "destination": "/Game/Art/Legacy56/VFX/characters/NewNiagaraSystem",
+    "category": "VFX"
+  },
+  {
+    "source": "/Game/characters/NewNiagaraSystem1",
+    "destination": "/Game/Art/Legacy56/VFX/characters/NewNiagaraSystem1",
+    "category": "VFX"
+  },
+  {
+    "source": "/Game/characters/NewNiagaraSystem2",
+    "destination": "/Game/Art/Legacy56/VFX/characters/NewNiagaraSystem2",
+    "category": "VFX"
+  },
+  {
+    "source": "/Game/characters/boy/boy_Anim",
+    "destination": "/Game/Art/Legacy56/Animations/characters/boy/boy_Anim",
+    "category": "Animations"
+  },
+  {
+    "source": "/Game/characters/boy/boy_Skeleton",
+    "destination": "/Game/Art/Legacy56/Skeletons/characters/boy/boy_Skeleton",
+    "category": "Skeletons"
+  },
+  {
+    "source": "/Game/characters/boy/boy_stop",
+    "destination": "/Game/Art/Legacy56/Animations/characters/boy/boy_stop",
+    "category": "Animations"
+  },
+  {
+    "source": "/Game/characters/boy/boy",
+    "destination": "/Game/Art/Legacy56/SkeletalMeshes/characters/boy/boy",
+    "category": "SkeletalMeshes"
+  },
+  {
+    "source": "/Game/characters/doc/doctor_Anim",
+    "destination": "/Game/Art/Legacy56/Animations/characters/doc/doctor_Anim",
+    "category": "Animations"
+  },
+  {
+    "source": "/Game/characters/doc/doctor_Skeleton",
+    "destination": "/Game/Art/Legacy56/Skeletons/characters/doc/doctor_Skeleton",
+    "category": "Skeletons"
+  },
+  {
+    "source": "/Game/characters/doc/doctor_walking",
+    "destination": "/Game/Art/Legacy56/Animations/characters/doc/doctor_walking",
+    "category": "Animations"
+  },
+  {
+    "source": "/Game/characters/doc/doctor",
+    "destination": "/Game/Art/Legacy56/SkeletalMeshes/characters/doc/doctor",
+    "category": "SkeletalMeshes"
+  },
+  {
+    "source": "/Game/characters/girl/girl_Anim",
+    "destination": "/Game/Art/Legacy56/Animations/characters/girl/girl_Anim",
+    "category": "Animations"
+  },
+  {
+    "source": "/Game/characters/girl/girl_Skeleton",
+    "destination": "/Game/Art/Legacy56/Skeletons/characters/girl/girl_Skeleton",
+    "category": "Skeletons"
+  },
+  {
+    "source": "/Game/characters/girl/girl_stop",
+    "destination": "/Game/Art/Legacy56/Animations/characters/girl/girl_stop",
+    "category": "Animations"
+  },
+  {
+    "source": "/Game/characters/girl/girl",
+    "destination": "/Game/Art/Legacy56/SkeletalMeshes/characters/girl/girl",
+    "category": "SkeletalMeshes"
+  },
+  {
+    "source": "/Game/characters/magician/magician_Anim",
+    "destination": "/Game/Art/Legacy56/Animations/characters/magician/magician_Anim",
+    "category": "Animations"
+  },
+  {
+    "source": "/Game/characters/magician/magician_Skeleton",
+    "destination": "/Game/Art/Legacy56/Skeletons/characters/magician/magician_Skeleton",
+    "category": "Skeletons"
+  },
+  {
+    "source": "/Game/characters/magician/magician",
+    "destination": "/Game/Art/Legacy56/SkeletalMeshes/characters/magician/magician",
+    "category": "SkeletalMeshes"
+  },
+  {
+    "source": "/Game/characters/mom/mom_Anim",
+    "destination": "/Game/Art/Legacy56/Animations/characters/mom/mom_Anim",
+    "category": "Animations"
+  },
+  {
+    "source": "/Game/characters/mom/mom_Hugging",
+    "destination": "/Game/Art/Legacy56/Animations/characters/mom/mom_Hugging",
+    "category": "Animations"
+  },
+  {
+    "source": "/Game/characters/mom/mom_HuggingStop",
+    "destination": "/Game/Art/Legacy56/Animations/characters/mom/mom_HuggingStop",
+    "category": "Animations"
+  },
+  {
+    "source": "/Game/characters/mom/mom_sitting",
+    "destination": "/Game/Art/Legacy56/Animations/characters/mom/mom_sitting",
+    "category": "Animations"
+  },
+  {
+    "source": "/Game/characters/mom/mom_Skeleton",
+    "destination": "/Game/Art/Legacy56/Skeletons/characters/mom/mom_Skeleton",
+    "category": "Skeletons"
+  },
+  {
+    "source": "/Game/characters/mom/mom_walking",
+    "destination": "/Game/Art/Legacy56/Animations/characters/mom/mom_walking",
+    "category": "Animations"
+  },
+  {
+    "source": "/Game/characters/mom/mom",
+    "destination": "/Game/Art/Legacy56/SkeletalMeshes/characters/mom/mom",
+    "category": "SkeletalMeshes"
+  },
+  {
+    "source": "/Game/meshes/кресло",
+    "destination": "/Game/Art/Legacy56/StaticMeshes/meshes/кресло",
+    "category": "StaticMeshes"
+  },
+  {
+    "source": "/Game/meshes/chair",
+    "destination": "/Game/Art/Legacy56/StaticMeshes/meshes/chair",
+    "category": "StaticMeshes"
+  },
+  {
+    "source": "/Game/meshes/Circle_001",
+    "destination": "/Game/Art/Legacy56/StaticMeshes/meshes/Circle_001",
+    "category": "StaticMeshes"
+  },
+  {
+    "source": "/Game/meshes/Circle_002",
+    "destination": "/Game/Art/Legacy56/StaticMeshes/meshes/Circle_002",
+    "category": "StaticMeshes"
+  },
+  {
+    "source": "/Game/meshes/Circle_003",
+    "destination": "/Game/Art/Legacy56/StaticMeshes/meshes/Circle_003",
+    "category": "StaticMeshes"
+  },
+  {
+    "source": "/Game/meshes/Circle_004",
+    "destination": "/Game/Art/Legacy56/StaticMeshes/meshes/Circle_004",
+    "category": "StaticMeshes"
+  },
+  {
+    "source": "/Game/meshes/Circle_005",
+    "destination": "/Game/Art/Legacy56/StaticMeshes/meshes/Circle_005",
+    "category": "StaticMeshes"
+  },
+  {
+    "source": "/Game/meshes/Circle_006",
+    "destination": "/Game/Art/Legacy56/StaticMeshes/meshes/Circle_006",
+    "category": "StaticMeshes"
+  },
+  {
+    "source": "/Game/meshes/Circle_007",
+    "destination": "/Game/Art/Legacy56/StaticMeshes/meshes/Circle_007",
+    "category": "StaticMeshes"
+  },
+  {
+    "source": "/Game/meshes/Circle_008",
+    "destination": "/Game/Art/Legacy56/StaticMeshes/meshes/Circle_008",
+    "category": "StaticMeshes"
+  },
+  {
+    "source": "/Game/meshes/Circle_009",
+    "destination": "/Game/Art/Legacy56/StaticMeshes/meshes/Circle_009",
+    "category": "StaticMeshes"
+  },
+  {
+    "source": "/Game/meshes/Circle_010",
+    "destination": "/Game/Art/Legacy56/StaticMeshes/meshes/Circle_010",
+    "category": "StaticMeshes"
+  },
+  {
+    "source": "/Game/meshes/Circle_011",
+    "destination": "/Game/Art/Legacy56/StaticMeshes/meshes/Circle_011",
+    "category": "StaticMeshes"
+  },
+  {
+    "source": "/Game/meshes/Circle",
+    "destination": "/Game/Art/Legacy56/StaticMeshes/meshes/Circle",
+    "category": "StaticMeshes"
+  },
+  {
+    "source": "/Game/meshes/Cube_001",
+    "destination": "/Game/Art/Legacy56/StaticMeshes/meshes/Cube_001",
+    "category": "StaticMeshes"
+  },
+  {
+    "source": "/Game/meshes/Cube_002",
+    "destination": "/Game/Art/Legacy56/StaticMeshes/meshes/Cube_002",
+    "category": "StaticMeshes"
+  },
+  {
+    "source": "/Game/meshes/Cube_003",
+    "destination": "/Game/Art/Legacy56/StaticMeshes/meshes/Cube_003",
+    "category": "StaticMeshes"
+  },
+  {
+    "source": "/Game/meshes/Cube_004",
+    "destination": "/Game/Art/Legacy56/StaticMeshes/meshes/Cube_004",
+    "category": "StaticMeshes"
+  },
+  {
+    "source": "/Game/meshes/Cube_005",
+    "destination": "/Game/Art/Legacy56/StaticMeshes/meshes/Cube_005",
+    "category": "StaticMeshes"
+  },
+  {
+    "source": "/Game/meshes/Cube_006",
+    "destination": "/Game/Art/Legacy56/StaticMeshes/meshes/Cube_006",
+    "category": "StaticMeshes"
+  },
+  {
+    "source": "/Game/meshes/Cube_007",
+    "destination": "/Game/Art/Legacy56/StaticMeshes/meshes/Cube_007",
+    "category": "StaticMeshes"
+  },
+  {
+    "source": "/Game/meshes/Cube_008",
+    "destination": "/Game/Art/Legacy56/StaticMeshes/meshes/Cube_008",
+    "category": "StaticMeshes"
+  },
+  {
+    "source": "/Game/meshes/Cube_009",
+    "destination": "/Game/Art/Legacy56/StaticMeshes/meshes/Cube_009",
+    "category": "StaticMeshes"
+  },
+  {
+    "source": "/Game/meshes/Cube_010",
+    "destination": "/Game/Art/Legacy56/StaticMeshes/meshes/Cube_010",
+    "category": "StaticMeshes"
+  },
+  {
+    "source": "/Game/meshes/Cube_011",
+    "destination": "/Game/Art/Legacy56/StaticMeshes/meshes/Cube_011",
+    "category": "StaticMeshes"
+  },
+  {
+    "source": "/Game/meshes/Cube_012",
+    "destination": "/Game/Art/Legacy56/StaticMeshes/meshes/Cube_012",
+    "category": "StaticMeshes"
+  },
+  {
+    "source": "/Game/meshes/Cube_013",
+    "destination": "/Game/Art/Legacy56/StaticMeshes/meshes/Cube_013",
+    "category": "StaticMeshes"
+  },
+  {
+    "source": "/Game/meshes/Cube_014",
+    "destination": "/Game/Art/Legacy56/StaticMeshes/meshes/Cube_014",
+    "category": "StaticMeshes"
+  },
+  {
+    "source": "/Game/meshes/Cube",
+    "destination": "/Game/Art/Legacy56/StaticMeshes/meshes/Cube",
+    "category": "StaticMeshes"
+  },
+  {
+    "source": "/Game/meshes/Cylinder_001",
+    "destination": "/Game/Art/Legacy56/StaticMeshes/meshes/Cylinder_001",
+    "category": "StaticMeshes"
+  },
+  {
+    "source": "/Game/meshes/Cylinder_002",
+    "destination": "/Game/Art/Legacy56/StaticMeshes/meshes/Cylinder_002",
+    "category": "StaticMeshes"
+  },
+  {
+    "source": "/Game/meshes/Cylinder_003",
+    "destination": "/Game/Art/Legacy56/StaticMeshes/meshes/Cylinder_003",
+    "category": "StaticMeshes"
+  },
+  {
+    "source": "/Game/meshes/Cylinder_004",
+    "destination": "/Game/Art/Legacy56/StaticMeshes/meshes/Cylinder_004",
+    "category": "StaticMeshes"
+  },
+  {
+    "source": "/Game/meshes/Cylinder_005",
+    "destination": "/Game/Art/Legacy56/StaticMeshes/meshes/Cylinder_005",
+    "category": "StaticMeshes"
+  },
+  {
+    "source": "/Game/meshes/Cylinder_006",
+    "destination": "/Game/Art/Legacy56/StaticMeshes/meshes/Cylinder_006",
+    "category": "StaticMeshes"
+  },
+  {
+    "source": "/Game/meshes/Cylinder_007",
+    "destination": "/Game/Art/Legacy56/StaticMeshes/meshes/Cylinder_007",
+    "category": "StaticMeshes"
+  },
+  {
+    "source": "/Game/meshes/Cylinder_008",
+    "destination": "/Game/Art/Legacy56/StaticMeshes/meshes/Cylinder_008",
+    "category": "StaticMeshes"
+  },
+  {
+    "source": "/Game/meshes/Cylinder_009",
+    "destination": "/Game/Art/Legacy56/StaticMeshes/meshes/Cylinder_009",
+    "category": "StaticMeshes"
+  },
+  {
+    "source": "/Game/meshes/Cylinder_010",
+    "destination": "/Game/Art/Legacy56/StaticMeshes/meshes/Cylinder_010",
+    "category": "StaticMeshes"
+  },
+  {
+    "source": "/Game/meshes/Cylinder_011",
+    "destination": "/Game/Art/Legacy56/StaticMeshes/meshes/Cylinder_011",
+    "category": "StaticMeshes"
+  },
+  {
+    "source": "/Game/meshes/Cylinder_012",
+    "destination": "/Game/Art/Legacy56/StaticMeshes/meshes/Cylinder_012",
+    "category": "StaticMeshes"
+  },
+  {
+    "source": "/Game/meshes/Cylinder_019",
+    "destination": "/Game/Art/Legacy56/StaticMeshes/meshes/Cylinder_019",
+    "category": "StaticMeshes"
+  },
+  {
+    "source": "/Game/meshes/Cylinder_020",
+    "destination": "/Game/Art/Legacy56/StaticMeshes/meshes/Cylinder_020",
+    "category": "StaticMeshes"
+  },
+  {
+    "source": "/Game/meshes/Cylinder",
+    "destination": "/Game/Art/Legacy56/StaticMeshes/meshes/Cylinder",
+    "category": "StaticMeshes"
+  },
+  {
+    "source": "/Game/meshes/greenfloor",
+    "destination": "/Game/Art/Legacy56/Materials/meshes/greenfloor",
+    "category": "Materials"
+  },
+  {
+    "source": "/Game/meshes/Material_002",
+    "destination": "/Game/Art/Legacy56/Materials/meshes/Material_002",
+    "category": "Materials"
+  },
+  {
+    "source": "/Game/meshes/orangefloor",
+    "destination": "/Game/Art/Legacy56/Materials/meshes/orangefloor",
+    "category": "Materials"
+  },
+  {
+    "source": "/Game/meshes/paper_0022_roughness_1k",
+    "destination": "/Game/Art/Legacy56/Textures/meshes/paper_0022_roughness_1k",
+    "category": "Textures"
+  },
+  {
+    "source": "/Game/meshes/Plane_001",
+    "destination": "/Game/Art/Legacy56/StaticMeshes/meshes/Plane_001",
+    "category": "StaticMeshes"
+  },
+  {
+    "source": "/Game/meshes/Plane_002",
+    "destination": "/Game/Art/Legacy56/StaticMeshes/meshes/Plane_002",
+    "category": "StaticMeshes"
+  },
+  {
+    "source": "/Game/meshes/Plane_003",
+    "destination": "/Game/Art/Legacy56/StaticMeshes/meshes/Plane_003",
+    "category": "StaticMeshes"
+  },
+  {
+    "source": "/Game/meshes/Plane_004",
+    "destination": "/Game/Art/Legacy56/StaticMeshes/meshes/Plane_004",
+    "category": "StaticMeshes"
+  },
+  {
+    "source": "/Game/meshes/Plane_005",
+    "destination": "/Game/Art/Legacy56/StaticMeshes/meshes/Plane_005",
+    "category": "StaticMeshes"
+  },
+  {
+    "source": "/Game/meshes/Plane_006",
+    "destination": "/Game/Art/Legacy56/StaticMeshes/meshes/Plane_006",
+    "category": "StaticMeshes"
+  },
+  {
+    "source": "/Game/meshes/Plane_007",
+    "destination": "/Game/Art/Legacy56/StaticMeshes/meshes/Plane_007",
+    "category": "StaticMeshes"
+  },
+  {
+    "source": "/Game/meshes/Plane_008",
+    "destination": "/Game/Art/Legacy56/StaticMeshes/meshes/Plane_008",
+    "category": "StaticMeshes"
+  },
+  {
+    "source": "/Game/meshes/Plane_009",
+    "destination": "/Game/Art/Legacy56/StaticMeshes/meshes/Plane_009",
+    "category": "StaticMeshes"
+  },
+  {
+    "source": "/Game/meshes/Plane_010",
+    "destination": "/Game/Art/Legacy56/StaticMeshes/meshes/Plane_010",
+    "category": "StaticMeshes"
+  },
+  {
+    "source": "/Game/meshes/Plane_011",
+    "destination": "/Game/Art/Legacy56/StaticMeshes/meshes/Plane_011",
+    "category": "StaticMeshes"
+  },
+  {
+    "source": "/Game/meshes/Plane_015",
+    "destination": "/Game/Art/Legacy56/StaticMeshes/meshes/Plane_015",
+    "category": "StaticMeshes"
+  },
+  {
+    "source": "/Game/meshes/Plane_016",
+    "destination": "/Game/Art/Legacy56/StaticMeshes/meshes/Plane_016",
+    "category": "StaticMeshes"
+  },
+  {
+    "source": "/Game/meshes/Plane_017",
+    "destination": "/Game/Art/Legacy56/StaticMeshes/meshes/Plane_017",
+    "category": "StaticMeshes"
+  },
+  {
+    "source": "/Game/meshes/Plane_018",
+    "destination": "/Game/Art/Legacy56/StaticMeshes/meshes/Plane_018",
+    "category": "StaticMeshes"
+  },
+  {
+    "source": "/Game/meshes/Plane_019",
+    "destination": "/Game/Art/Legacy56/StaticMeshes/meshes/Plane_019",
+    "category": "StaticMeshes"
+  },
+  {
+    "source": "/Game/meshes/Plane_022",
+    "destination": "/Game/Art/Legacy56/StaticMeshes/meshes/Plane_022",
+    "category": "StaticMeshes"
+  },
+  {
+    "source": "/Game/meshes/Plane_024",
+    "destination": "/Game/Art/Legacy56/StaticMeshes/meshes/Plane_024",
+    "category": "StaticMeshes"
+  },
+  {
+    "source": "/Game/meshes/Plane_025",
+    "destination": "/Game/Art/Legacy56/StaticMeshes/meshes/Plane_025",
+    "category": "StaticMeshes"
+  },
+  {
+    "source": "/Game/meshes/Plane_026",
+    "destination": "/Game/Art/Legacy56/StaticMeshes/meshes/Plane_026",
+    "category": "StaticMeshes"
+  },
+  {
+    "source": "/Game/meshes/Plane_027",
+    "destination": "/Game/Art/Legacy56/StaticMeshes/meshes/Plane_027",
+    "category": "StaticMeshes"
+  },
+  {
+    "source": "/Game/meshes/Plane_028",
+    "destination": "/Game/Art/Legacy56/StaticMeshes/meshes/Plane_028",
+    "category": "StaticMeshes"
+  },
+  {
+    "source": "/Game/meshes/Plane_032",
+    "destination": "/Game/Art/Legacy56/StaticMeshes/meshes/Plane_032",
+    "category": "StaticMeshes"
+  },
+  {
+    "source": "/Game/meshes/Plane_035",
+    "destination": "/Game/Art/Legacy56/StaticMeshes/meshes/Plane_035",
+    "category": "StaticMeshes"
+  },
+  {
+    "source": "/Game/meshes/Plane_036",
+    "destination": "/Game/Art/Legacy56/StaticMeshes/meshes/Plane_036",
+    "category": "StaticMeshes"
+  },
+  {
+    "source": "/Game/meshes/Plane_037",
+    "destination": "/Game/Art/Legacy56/StaticMeshes/meshes/Plane_037",
+    "category": "StaticMeshes"
+  },
+  {
+    "source": "/Game/meshes/Plane_038",
+    "destination": "/Game/Art/Legacy56/StaticMeshes/meshes/Plane_038",
+    "category": "StaticMeshes"
+  },
+  {
+    "source": "/Game/meshes/Plane_039",
+    "destination": "/Game/Art/Legacy56/StaticMeshes/meshes/Plane_039",
+    "category": "StaticMeshes"
+  },
+  {
+    "source": "/Game/meshes/Plane_040",
+    "destination": "/Game/Art/Legacy56/StaticMeshes/meshes/Plane_040",
+    "category": "StaticMeshes"
+  },
+  {
+    "source": "/Game/meshes/Plane_041",
+    "destination": "/Game/Art/Legacy56/StaticMeshes/meshes/Plane_041",
+    "category": "StaticMeshes"
+  },
+  {
+    "source": "/Game/meshes/Plane_042",
+    "destination": "/Game/Art/Legacy56/StaticMeshes/meshes/Plane_042",
+    "category": "StaticMeshes"
+  },
+  {
+    "source": "/Game/meshes/Plane_046",
+    "destination": "/Game/Art/Legacy56/StaticMeshes/meshes/Plane_046",
+    "category": "StaticMeshes"
+  },
+  {
+    "source": "/Game/meshes/Plane",
+    "destination": "/Game/Art/Legacy56/StaticMeshes/meshes/Plane",
+    "category": "StaticMeshes"
+  },
+  {
+    "source": "/Game/meshes/purplefloor_001",
+    "destination": "/Game/Art/Legacy56/Materials/meshes/purplefloor_001",
+    "category": "Materials"
+  },
+  {
+    "source": "/Game/meshes/redfloor",
+    "destination": "/Game/Art/Legacy56/Materials/meshes/redfloor",
+    "category": "Materials"
+  },
+  {
+    "source": "/Game/meshes/Sphere_001",
+    "destination": "/Game/Art/Legacy56/StaticMeshes/meshes/Sphere_001",
+    "category": "StaticMeshes"
+  },
+  {
+    "source": "/Game/meshes/Sphere",
+    "destination": "/Game/Art/Legacy56/StaticMeshes/meshes/Sphere",
+    "category": "StaticMeshes"
+  },
+  {
+    "source": "/Game/meshes/yellowfloor",
+    "destination": "/Game/Art/Legacy56/Materials/meshes/yellowfloor",
+    "category": "Materials"
+  },
+  {
+    "source": "/Game/meshescopy/Cube_010",
+    "destination": "/Game/Art/Legacy56/StaticMeshes/meshescopy/Cube_010",
+    "category": "StaticMeshes"
+  },
+  {
+    "source": "/Game/meshescopy/Plane",
+    "destination": "/Game/meshescopy/Plane",
+    "category": "Redirector"
+  },
+  {
+    "source": "/Game/meshescopy/stars",
+    "destination": "/Game/Art/Legacy56/StaticMeshes/meshescopy/stars",
+    "category": "StaticMeshes"
+  },
+  {
+    "source": "/Game/meshescopy/table",
+    "destination": "/Game/Art/Legacy56/StaticMeshes/meshescopy/table",
+    "category": "StaticMeshes"
+  },
+  {
+    "source": "/Game/MM/line",
+    "destination": "/Game/Art/Legacy56/Materials/MM/line",
+    "category": "Materials"
+  },
+  {
+    "source": "/Game/MM/MI_Basecolor_blue",
+    "destination": "/Game/Art/Legacy56/MaterialInstances/MM/MI_Basecolor_blue",
+    "category": "MaterialInstances"
+  },
+  {
+    "source": "/Game/MM/MI_Basecolor_green",
+    "destination": "/Game/Art/Legacy56/MaterialInstances/MM/MI_Basecolor_green",
+    "category": "MaterialInstances"
+  },
+  {
+    "source": "/Game/MM/MI_Basecolor_lightblue",
+    "destination": "/Game/Art/Legacy56/MaterialInstances/MM/MI_Basecolor_lightblue",
+    "category": "MaterialInstances"
+  },
+  {
+    "source": "/Game/MM/MI_Basecolor_orange",
+    "destination": "/Game/Art/Legacy56/MaterialInstances/MM/MI_Basecolor_orange",
+    "category": "MaterialInstances"
+  },
+  {
+    "source": "/Game/MM/MI_Basecolor_purple",
+    "destination": "/Game/Art/Legacy56/MaterialInstances/MM/MI_Basecolor_purple",
+    "category": "MaterialInstances"
+  },
+  {
+    "source": "/Game/MM/MI_Basecolor_red",
+    "destination": "/Game/Art/Legacy56/MaterialInstances/MM/MI_Basecolor_red",
+    "category": "MaterialInstances"
+  },
+  {
+    "source": "/Game/MM/MI_Basecolor_yellow",
+    "destination": "/Game/Art/Legacy56/MaterialInstances/MM/MI_Basecolor_yellow",
+    "category": "MaterialInstances"
+  },
+  {
+    "source": "/Game/MM/MI_blanket_doct",
+    "destination": "/Game/Art/Legacy56/MaterialInstances/MM/MI_blanket_doct",
+    "category": "MaterialInstances"
+  },
+  {
+    "source": "/Game/MM/MI_blanket_ent",
+    "destination": "/Game/Art/Legacy56/MaterialInstances/MM/MI_blanket_ent",
+    "category": "MaterialInstances"
+  },
+  {
+    "source": "/Game/MM/MI_blanket_fam",
+    "destination": "/Game/Art/Legacy56/MaterialInstances/MM/MI_blanket_fam",
+    "category": "MaterialInstances"
+  },
+  {
+    "source": "/Game/MM/MI_Blanket_mag1",
+    "destination": "/Game/Art/Legacy56/MaterialInstances/MM/MI_Blanket_mag1",
+    "category": "MaterialInstances"
+  },
+  {
+    "source": "/Game/MM/MI_blanket_money",
+    "destination": "/Game/Art/Legacy56/MaterialInstances/MM/MI_blanket_money",
+    "category": "MaterialInstances"
+  },
+  {
+    "source": "/Game/MM/MI_blanket_work",
+    "destination": "/Game/Art/Legacy56/MaterialInstances/MM/MI_blanket_work",
+    "category": "MaterialInstances"
+  },
+  {
+    "source": "/Game/MM/MI_floor_doctor",
+    "destination": "/Game/Art/Legacy56/MaterialInstances/MM/MI_floor_doctor",
+    "category": "MaterialInstances"
+  },
+  {
+    "source": "/Game/MM/MI_floor_ent",
+    "destination": "/Game/Art/Legacy56/MaterialInstances/MM/MI_floor_ent",
+    "category": "MaterialInstances"
+  },
+  {
+    "source": "/Game/MM/MI_floor_fam",
+    "destination": "/Game/Art/Legacy56/MaterialInstances/MM/MI_floor_fam",
+    "category": "MaterialInstances"
+  },
+  {
+    "source": "/Game/MM/MI_floor_home",
+    "destination": "/Game/Art/Legacy56/MaterialInstances/MM/MI_floor_home",
+    "category": "MaterialInstances"
+  },
+  {
+    "source": "/Game/MM/MI_floor_magician",
+    "destination": "/Game/Art/Legacy56/MaterialInstances/MM/MI_floor_magician",
+    "category": "MaterialInstances"
+  },
+  {
+    "source": "/Game/MM/MI_floor_raibow",
+    "destination": "/Game/Art/Legacy56/MaterialInstances/MM/MI_floor_raibow",
+    "category": "MaterialInstances"
+  },
+  {
+    "source": "/Game/MM/MI_floor_work",
+    "destination": "/Game/Art/Legacy56/MaterialInstances/MM/MI_floor_work",
+    "category": "MaterialInstances"
+  },
+  {
+    "source": "/Game/MM/MM_Basecolor_White",
+    "destination": "/Game/Art/Legacy56/MaterialInstances/MM/MM_Basecolor_White",
+    "category": "MaterialInstances"
+  },
+  {
+    "source": "/Game/MM/MM_Basecolor",
+    "destination": "/Game/Art/Legacy56/Materials/MM/MM_Basecolor",
+    "category": "Materials"
+  },
+  {
+    "source": "/Game/MM/MM_Black",
+    "destination": "/Game/Art/Legacy56/MaterialInstances/MM/MM_Black",
+    "category": "MaterialInstances"
+  },
+  {
+    "source": "/Game/MM/MM_blanket",
+    "destination": "/Game/Art/Legacy56/Materials/MM/MM_blanket",
+    "category": "Materials"
+  },
+  {
+    "source": "/Game/MM/MM_floor",
+    "destination": "/Game/Art/Legacy56/Materials/MM/MM_floor",
+    "category": "Materials"
+  },
+  {
+    "source": "/Game/MM/MM_stars",
+    "destination": "/Game/Art/Legacy56/Materials/MM/MM_stars",
+    "category": "Materials"
+  },
+  {
+    "source": "/Game/MM/MM_Transparent",
+    "destination": "/Game/Art/Legacy56/Materials/MM/MM_Transparent",
+    "category": "Materials"
+  },
+  {
+    "source": "/Game/textures/blanketentertainment",
+    "destination": "/Game/Art/Legacy56/Textures/textures/blanketentertainment",
+    "category": "Textures"
+  },
+  {
+    "source": "/Game/textures/blanketfamily",
+    "destination": "/Game/Art/Legacy56/Textures/textures/blanketfamily",
+    "category": "Textures"
+  },
+  {
+    "source": "/Game/textures/blanketfree",
+    "destination": "/Game/Art/Legacy56/Textures/textures/blanketfree",
+    "category": "Textures"
+  },
+  {
+    "source": "/Game/textures/blankethome",
+    "destination": "/Game/Art/Legacy56/Textures/textures/blankethome",
+    "category": "Textures"
+  },
+  {
+    "source": "/Game/textures/blanketmagician",
+    "destination": "/Game/Art/Legacy56/Textures/textures/blanketmagician",
+    "category": "Textures"
+  },
+  {
+    "source": "/Game/textures/blanketmoney",
+    "destination": "/Game/Art/Legacy56/Textures/textures/blanketmoney",
+    "category": "Textures"
+  },
+  {
+    "source": "/Game/textures/blanketwork",
+    "destination": "/Game/Art/Legacy56/Textures/textures/blanketwork",
+    "category": "Textures"
+  },
+  {
+    "source": "/Game/textures/bluefloorcolor",
+    "destination": "/Game/Art/Legacy56/Textures/textures/bluefloorcolor",
+    "category": "Textures"
+  },
+  {
+    "source": "/Game/textures/greenfloorcolor",
+    "destination": "/Game/Art/Legacy56/Textures/textures/greenfloorcolor",
+    "category": "Textures"
+  },
+  {
+    "source": "/Game/textures/lightbluefloorcolor",
+    "destination": "/Game/Art/Legacy56/Textures/textures/lightbluefloorcolor",
+    "category": "Textures"
+  },
+  {
+    "source": "/Game/textures/Material-60-A_AmbientOcclusion",
+    "destination": "/Game/Art/Legacy56/Textures/textures/Material-60-A_AmbientOcclusion",
+    "category": "Textures"
+  },
+  {
+    "source": "/Game/textures/Material-60-A_BaseColor",
+    "destination": "/Game/Art/Legacy56/Textures/textures/Material-60-A_BaseColor",
+    "category": "Textures"
+  },
+  {
+    "source": "/Game/textures/Material-60-A_Metallic",
+    "destination": "/Game/Art/Legacy56/Textures/textures/Material-60-A_Metallic",
+    "category": "Textures"
+  },
+  {
+    "source": "/Game/textures/Material-60-A_Normal",
+    "destination": "/Game/Art/Legacy56/Textures/textures/Material-60-A_Normal",
+    "category": "Textures"
+  },
+  {
+    "source": "/Game/textures/Material-60-A_Roughness",
+    "destination": "/Game/Art/Legacy56/Textures/textures/Material-60-A_Roughness",
+    "category": "Textures"
+  },
+  {
+    "source": "/Game/textures/orangefloorcolor",
+    "destination": "/Game/Art/Legacy56/Textures/textures/orangefloorcolor",
+    "category": "Textures"
+  },
+  {
+    "source": "/Game/textures/paperfolded_ao",
+    "destination": "/Game/Art/Legacy56/Textures/textures/paperfolded_ao",
+    "category": "Textures"
+  },
+  {
+    "source": "/Game/textures/paperfolded_color",
+    "destination": "/Game/Art/Legacy56/Textures/textures/paperfolded_color",
+    "category": "Textures"
+  },
+  {
+    "source": "/Game/textures/paperfolded_normale",
+    "destination": "/Game/Art/Legacy56/Textures/textures/paperfolded_normale",
+    "category": "Textures"
+  },
+  {
+    "source": "/Game/textures/paperfolded_roughness",
+    "destination": "/Game/Art/Legacy56/Textures/textures/paperfolded_roughness",
+    "category": "Textures"
+  },
+  {
+    "source": "/Game/textures/purplefloorcolor",
+    "destination": "/Game/Art/Legacy56/Textures/textures/purplefloorcolor",
+    "category": "Textures"
+  },
+  {
+    "source": "/Game/textures/rainbowfloorcolor",
+    "destination": "/Game/Art/Legacy56/Textures/textures/rainbowfloorcolor",
+    "category": "Textures"
+  },
+  {
+    "source": "/Game/textures/redfloorcolor",
+    "destination": "/Game/Art/Legacy56/Textures/textures/redfloorcolor",
+    "category": "Textures"
+  },
+  {
+    "source": "/Game/textures/yellowfloorcolor",
+    "destination": "/Game/Art/Legacy56/Textures/textures/yellowfloorcolor",
+    "category": "Textures"
+  }
+]

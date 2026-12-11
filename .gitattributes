@@ -1,2 +1,5 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+# Unreal packages cannot be merged as text
+*.uasset binary
+*.umap binary
